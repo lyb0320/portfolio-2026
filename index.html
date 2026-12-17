@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Portfolio · 임예빈</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- =========================================================
+     ICON SPRITE
+     - 사용자 제공 아이콘(아이콘 폴더)을 currentColor 로 변환해 테마/선택 상태를 CSS color 하나로 제어
+     - [NEW] 표시는 같은 톤(24 grid · 1.5 stroke · round cap)으로 새로 그린 아이콘
+     ========================================================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- user_icon.svg -->
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 21C19.8608 19.1952 19.0761 17.501 17.7896 16.2276C16.5032 14.9542 14.8011 14.1868 12.995 14.066L12 14C11.646 14.01 11.3127 14.0227 11 14.038C7.3 14.219 4.284 17.306 4 21"/>
+      <path d="M16 7C16 9.20914 14.2091 11 12 11C9.79086 11 8 9.20914 8 7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7Z"/>
+    </symbol>
+    <!-- project_icon.svg -->
+    <symbol id="i-project" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="3.5" stroke-linecap="square">
+      <path d="M7 11.5H17M7 15H13M3 7C3 6.46957 3.21071 5.96086 3.58579 5.58579C3.96086 5.21071 4.46957 5 5 5H9.5L11.5 7H19C19.5304 7 20.0391 7.21071 20.4142 7.58579C20.7893 7.96086 21 8.46957 21 9V17C21 17.5304 20.7893 18.0391 20.4142 18.4142C20.0391 18.7893 19.5304 19 19 19H5C4.46957 19 3.96086 18.7893 3.58579 18.4142C3.21071 18.0391 3 17.5304 3 17V7Z"/>
+    </symbol>
+    <!-- history_icon.svg -->
+    <symbol id="i-history" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.0002 4.49877C13.5309 4.49903 15.0249 4.96765 16.2815 5.84169C17.5381 6.71573 18.4972 7.95334 19.0299 9.38832C19.5627 10.8233 19.6437 12.3869 19.2619 13.8693C18.8801 15.3516 18.054 16.6816 16.8943 17.6807C15.7347 18.6799 14.2971 19.3002 12.7746 19.4585C11.2521 19.6169 9.71765 19.3055 8.37724 18.5664C7.03684 17.8272 5.9547 16.6956 5.27613 15.3236C4.59756 13.9515 4.35506 12.4047 4.5812 10.8908C4.6482 10.4368 4.3162 9.99876 3.8572 9.99876C3.67811 9.99571 3.50384 10.0568 3.36591 10.1711C3.22798 10.2854 3.1355 10.4452 3.1052 10.6218C2.78054 12.7168 3.20588 14.8592 4.30625 16.6713C5.40662 18.4834 7.11137 19.8489 9.12 20.5271C11.1286 21.2053 13.3122 21.1526 15.2858 20.3784C17.2594 19.6041 18.8964 18.1581 19.9081 16.295C20.9198 14.432 21.2414 12.2716 20.8161 10.1946C20.3908 8.11767 19.246 6.25753 17.5834 4.94207C15.9209 3.62661 13.8473 2.94029 11.7282 3.00408C9.60916 3.06787 7.58062 3.87768 6.0002 5.29077V4.24877C6.0002 4.04985 5.92118 3.85909 5.78053 3.71843C5.63988 3.57778 5.44911 3.49877 5.2502 3.49877C5.05129 3.49877 4.86052 3.57778 4.71987 3.71843C4.57922 3.85909 4.5002 4.04985 4.5002 4.24877V7.24876C4.5002 7.66277 4.8362 7.99876 5.2502 7.99876H8.2502C8.44911 7.99876 8.63988 7.91975 8.78053 7.7791C8.92118 7.63844 9.0002 7.44768 9.0002 7.24876C9.0002 7.04985 8.92118 6.85909 8.78053 6.71844C8.63988 6.57778 8.44911 6.49877 8.2502 6.49877H6.9002C8.28559 5.21031 10.1083 4.49554 12.0002 4.49877ZM12.5002 7.74876C12.5002 7.54985 12.4212 7.35909 12.2805 7.21843C12.1399 7.07778 11.9491 6.99877 11.7502 6.99877C11.5513 6.99877 11.3605 7.07778 11.2199 7.21843C11.0792 7.35909 11.0002 7.54985 11.0002 7.74876V12.2488C11.0002 12.6628 11.3362 12.9988 11.7502 12.9988H14.7502C14.9491 12.9988 15.1399 12.9197 15.2805 12.7791C15.4212 12.6384 15.5002 12.4477 15.5002 12.2488C15.5002 12.0499 15.4212 11.8591 15.2805 11.7184C15.1399 11.5778 14.9491 11.4988 14.7502 11.4988H12.5002V7.74876Z"/>
+    </symbol>
+    <!-- docu_icon.svg -->
+    <symbol id="i-docu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19.5 10.3711V19.5C19.5 20.0967 19.2629 20.669 18.841 21.091C18.419 21.5129 17.8467 21.75 17.25 21.75H6.75C6.15326 21.75 5.58097 21.5129 5.15901 21.091C4.73705 20.669 4.5 20.0967 4.5 19.5V4.5C4.5 3.90326 4.73705 3.33097 5.15901 2.90901C5.58097 2.48705 6.15326 2.25 6.75 2.25H11.3789C11.7766 2.25006 12.158 2.40804 12.4392 2.68922L19.0608 9.31078C19.342 9.59202 19.4999 9.97341 19.5 10.3711Z"/>
+      <path d="M12 2.625V8.25C12 8.64782 12.158 9.02936 12.4393 9.31066C12.7206 9.59196 13.1022 9.75 13.5 9.75H19.125"/>
+    </symbol>
+    <!-- layout-left.svg (사이드바 열림 상태) -->
+    <symbol id="i-layout" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10.5 3.5V24.5M9.1 3.5H18.9C20.8602 3.5 21.8403 3.5 22.589 3.88148C23.2475 4.21703 23.783 4.75247 24.1185 5.41103C24.5 6.15972 24.5 7.13982 24.5 9.1V18.9C24.5 20.8602 24.5 21.8403 24.1185 22.589C23.783 23.2475 23.2475 23.783 22.589 24.1185C21.8403 24.5 20.8602 24.5 18.9 24.5H9.1C7.13982 24.5 6.15972 24.5 5.41103 24.1185C4.75247 23.783 4.21703 23.2475 3.88148 22.589C3.5 21.8403 3.5 20.8602 3.5 18.9V9.1C3.5 7.13982 3.5 6.15972 3.88148 5.41103C4.21703 4.75247 4.75247 4.21703 5.41103 3.88148C6.15972 3.5 7.13982 3.5 9.1 3.5Z"/>
+    </symbol>
+    <!-- flex-align-left.svg (사이드바 접힘 상태) -->
+    <symbol id="i-layout-closed" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7.58333 20.4167L7.58333 7.58333M9.1 3.5H18.9C20.8602 3.5 21.8403 3.5 22.589 3.88148C23.2475 4.21703 23.783 4.75247 24.1185 5.41103C24.5 6.15972 24.5 7.13982 24.5 9.1V18.9C24.5 20.8602 24.5 21.8403 24.1185 22.589C23.783 23.2475 23.2475 23.783 22.589 24.1185C21.8403 24.5 20.8602 24.5 18.9 24.5H9.1C7.13982 24.5 6.15972 24.5 5.41103 24.1185C4.75247 23.783 4.21703 23.2475 3.88148 22.589C3.5 21.8403 3.5 20.8602 3.5 18.9V9.1C3.5 7.13982 3.5 6.15972 3.88148 5.41103C4.21703 4.75247 4.75247 4.21703 5.41103 3.88148C6.15972 3.5 7.13982 3.5 9.1 3.5Z"/>
+    </symbol>
+    <!-- Frame 1.svg (plus) -->
+    <symbol id="i-plus" viewBox="0 0 26 26" fill="currentColor">
+      <path d="M13 3.375C13.8284 3.375 14.5 4.04657 14.5 4.875V11.5H21.125C21.9534 11.5 22.625 12.1716 22.625 13C22.625 13.8284 21.9534 14.5 21.125 14.5H14.5V21.125C14.5 21.9534 13.8284 22.625 13 22.625C12.1716 22.625 11.5 21.9534 11.5 21.125V14.5H4.875C4.04657 14.5 3.375 13.8284 3.375 13C3.375 12.1716 4.04657 11.5 4.875 11.5H11.5V4.875C11.5 4.04657 12.1716 3.375 13 3.375Z"/>
+    </symbol>
+    <!-- Frame 1-1.svg (search) -->
+    <symbol id="i-search" viewBox="0 0 36 36" fill="currentColor">
+      <path d="M15.9824 3.90527C22.0601 4.21376 26.8936 9.24016 26.8936 15.3945L26.8789 15.9863C26.7568 18.393 25.8914 20.602 24.5127 22.3955L32.0273 29.9092C32.6128 30.495 32.613 31.4456 32.0273 32.0312C31.4417 32.6169 30.4911 32.6168 29.9053 32.0312L22.3916 24.5166C20.452 26.0074 18.026 26.8972 15.3906 26.8975L14.7979 26.8828C8.91626 26.5845 4.1999 21.8679 3.90137 15.9863L3.88672 15.3945C3.88672 9.04136 9.03745 3.89062 15.3906 3.89062L15.9824 3.90527ZM15.3906 6.89062C10.6943 6.89062 6.88672 10.6982 6.88672 15.3945C6.88723 20.0904 10.6946 23.8975 15.3906 23.8975C20.0862 23.897 23.893 20.0901 23.8936 15.3945C23.8936 10.6985 20.0865 6.89113 15.3906 6.89062Z"/>
+    </symbol>
+    <!-- icon-dark.svg (moon) -->
+    <symbol id="i-moon" viewBox="0 0 32 32" fill="currentColor">
+      <path d="M12.9025 6.29801C13.2591 6.16564 13.6172 6.46172 13.6052 6.84187C13.6015 6.95989 13.5996 7.07837 13.5996 7.19727C13.5997 13.3828 18.6143 18.3974 24.7998 18.3975C25.6133 18.3975 26.4061 18.3089 27.1701 18.1432C27.5418 18.0626 27.8979 18.3615 27.8325 18.7362C26.9142 23.9976 22.3241 27.9971 16.7998 27.9971C10.6143 27.997 5.59961 22.9824 5.59961 16.7969C5.59973 11.9824 8.63891 7.8808 12.9025 6.29801Z"/>
+    </symbol>
+    <!-- icon-light.svg (sun) -->
+    <symbol id="i-sun" viewBox="0 0 32 32" fill="none">
+      <path d="M16.7998 4V8M24.7998 8L22.3998 10.4M28.7998 16H24.7998M24.7998 24L22.3998 21.6M16.7998 28V24M8.7998 24L11.1998 21.6M4.7998 16H8.7998M8.7998 8L11.1998 10.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="16.8" cy="16.0031" r="4.8" fill="currentColor"/>
+    </symbol>
+
+    <!-- [NEW] 아래부터 추가 아이콘 (24 grid / stroke 1.5 / round) -->
+    <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chev-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6l6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-slideshow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M12 17v3.5M8 20.5h8"/><path d="M10.5 8.3v4.9l4-2.45z"/></symbol>
+    <symbol id="i-pdf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/></symbol>
+    <symbol id="i-slides" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12.5" rx="2.5"/><path d="M7 21h10"/><path d="M7 9.5h6M7 13h4"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 6.5h11M9 12h11M9 17.5h11"/><circle cx="4.75" cy="6.5" r=".9" fill="currentColor" stroke="none"/><circle cx="4.75" cy="12" r=".9" fill="currentColor" stroke="none"/><circle cx="4.75" cy="17.5" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8"/></symbol>
+    <symbol id="i-like" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M7.5 10.5v9.5H5a1.5 1.5 0 0 1-1.5-1.5V12A1.5 1.5 0 0 1 5 10.5h2.5zm0 0L11 4a2 2 0 0 1 3 1.9l-.5 3.6h5.1a2 2 0 0 1 2 2.3l-1.1 6.6a2 2 0 0 1-2 1.6H7.5"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"/><path d="M15.5 9.5a3.5 3.5 0 0 1 0 5M18 7a7 7 0 0 1 0 10"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V3.5M8 7.5l4-4 4 4"/><path d="M8.5 10.5H7A2.5 2.5 0 0 0 4.5 13v5A2.5 2.5 0 0 0 7 20.5h10a2.5 2.5 0 0 0 2.5-2.5v-5a2.5 2.5 0 0 0-2.5-2.5h-1.5"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="9.5" r="1.6"/><path d="M20.5 15.5l-4.5-4.5-8.5 8.5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <!-- chip icons -->
+    <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5L12 5l9.5 4.5L12 14 2.5 9.5z"/><path d="M6.5 11.5v4.3c0 1.3 2.5 2.7 5.5 2.7s5.5-1.4 5.5-2.7v-4.3M21.5 9.5v5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5L4 12l4.5 4.5M15.5 7.5L20 12l-4.5 4.5M13.5 5.5l-3 13"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l8.5 4.25L12 12.5 3.5 8.25 12 4z"/><path d="M3.5 12.25L12 16.5l8.5-4.25M3.5 16.25L12 20.5l8.5-4.25"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.2 1 2.1h5c0-.9.4-1.7 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 21V3.5M5.5 4h12l-2.5 4.25L17.5 12.5h-12"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.75"/><path d="M5 6v6c0 1.5 3.1 2.75 7 2.75s7-1.25 7-2.75V6M5 12v6c0 1.5 3.1 2.75 7 2.75s7-1.25 7-2.75v-6"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.25"/><path d="M3 19.5c.4-3 2.9-5.25 6-5.25s5.6 2.25 6 5.25M15.5 5a3.25 3.25 0 0 1 0 6M17.5 14.5c1.9.6 3.2 2.5 3.5 5"/></symbol>
+  </defs>
+</svg>
+
+
+<!-- =========================================================
+     00. SPLASH — glass toggle (dark → light)
+     ========================================================= -->
+<section class="splash" id="splash" aria-label="인트로">
+  <!-- Dot Field (React dot-field 를 바닐라로 이식) : 점 격자가 모여 제목이 되고, 스크롤하면 흩어지며 첫 화면으로 진입 -->
+  <div class="df-stage" id="dfStage">
+    <canvas class="df-glow" id="dfGlow" aria-hidden="true"></canvas>
+    <canvas class="df-dots" id="dfDots" aria-hidden="true"></canvas>
+    <div class="df-spot" id="dfSpot" aria-hidden="true"></div>
+    <h1 class="sr-only">Yae-bin Lim Portfolio</h1>
+    <div class="df-hint" id="dfHint" aria-hidden="true"><span class="df-mouse"><i></i></span></div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     APP
+     ========================================================= -->
+<div class="app" id="app" data-view="home">
+
+  <!-- 배경 (홈/기본) : 라이트/다크 레이어 크로스페이드 -->
+  <div class="app-bg" aria-hidden="true">
+    <div class="app-bg__layer app-bg__layer--light">
+      <span class="blob blob--cream"></span><span class="blob blob--lilac"></span><span class="blob blob--blue"></span>
+    </div>
+    <div class="app-bg__layer app-bg__layer--dark">
+      <span class="blob blob--violet"></span><span class="blob blob--indigo"></span>
+    </div>
+  </div>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar" aria-label="메인 메뉴">
+    <div class="sidebar__head">
+      <a class="sidebar__title" href="#home" data-go="home">Portfolio</a>
+      <button class="sidebar__toggle icon-btn" id="sidebarToggle" aria-label="사이드바 접기" aria-expanded="true">
+        <svg class="ico-open"><use href="#i-layout"/></svg>
+        <svg class="ico-closed"><use href="#i-layout-closed"/></svg>
+      </button>
+    </div>
+    <span class="sidebar__divider" aria-hidden="true"></span>
+
+    <nav class="nav">
+      <a class="nav__item" href="#intro" data-go="intro" style="--i:0">
+        <svg class="nav__ico"><use href="#i-user"/></svg><span class="nav__label">ABOUT ME</span>
+      </a>
+      <a class="nav__item" href="#projects" data-go="projects" style="--i:1">
+        <svg class="nav__ico"><use href="#i-project"/></svg><span class="nav__label">PROJECTS</span>
+      </a>
+      <a class="nav__item" href="#career" data-go="career" style="--i:2">
+        <svg class="nav__ico"><use href="#i-docu"/></svg><span class="nav__label">WORK PORTFOLIO</span>
+      </a>
+    </nav>
+
+    <div class="profile">
+      <div class="profile__photo"><img src="assets/profile.png" alt="임예빈 프로필 사진" /></div>
+      <p class="profile__name">임예빈 <span>Yaebin Lim</span></p>
+      <p class="profile__sub">UIUX 디자이너<i></i>두란노서원 재직 중</p>
+    </div>
+  </aside>
+
+  <!-- ===== THEME MINI TOGGLE (우측 상단) ===== -->
+  <button class="mtoggle no-tf" id="themeToggle" role="switch" aria-checked="true" aria-label="라이트 모드 / 다크 모드 전환">
+    <span class="mtoggle__sky mtoggle__sky--night no-tf"><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="mtoggle__sky mtoggle__sky--day no-tf"><b></b><b></b></span>
+    <span class="mtoggle__knob no-tf">
+      <span class="mtoggle__squash no-tf">
+        <svg class="mtoggle__ico mtoggle__ico--moon no-tf"><use href="#i-moon"/></svg>
+        <svg class="mtoggle__ico mtoggle__ico--sun no-tf"><use href="#i-sun"/></svg>
+      </span>
+    </span>
+  </button>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main" id="main">
+
+    <!-- 01. HOME -->
+    <section class="view view--home" data-view="home">
+      <div class="home">
+        <h2 class="home__title rise" style="--d:0">안녕하세요, 디자이너 <em>임예빈</em>입니다.</h2>
+
+        <form class="chatbar rise js-search" style="--d:1" role="search">
+          <div class="chatbar__inner">
+            <span class="orb" aria-hidden="true"></span>
+            <label class="chatbar__field">
+              <input class="chatbar__input" id="heroInput" type="text" aria-label="질문 입력" />
+              <!-- 타이핑 애니메이션 플레이스홀더 (포커스/입력 시 숨김) -->
+              <span class="chatbar__ghost" aria-hidden="true"><span class="chatbar__typed" data-text="디자인에 비즈니스적 사고와 AI의 가능성을 더합니다."></span><i class="chatbar__caret"></i></span>
+            </label>
+            <button class="chatbar__send" type="submit" aria-label="검색"><svg><use href="#i-search"/></svg></button>
+          </div>
+        </form>
+
+        <ul class="chips">
+          <li class="rise" style="--d:2"><button class="chip" data-q="경영학부 졸업"><b class="chip__hash">#</b>경영학부 졸업</button></li>
+          <li class="rise" style="--d:2.4"><button class="chip" data-q="UIUX 부트캠프"><b class="chip__hash">#</b>UIUX 부트캠프</button></li>
+          <li class="rise" style="--d:2.8"><button class="chip" data-q="UIUX 실무 경험"><b class="chip__hash">#</b>UIUX 실무 경험</button></li>
+          <li class="rise" style="--d:3.2"><button class="chip" data-q="Figma"><b class="chip__hash">#</b>Figma</button></li>
+          <li class="rise" style="--d:3.6"><button class="chip" data-q="Photoshop"><b class="chip__hash">#</b>Photoshop</button></li>
+          <li class="rise" style="--d:4"><button class="chip" data-q="Illustrator"><b class="chip__hash">#</b>Illustrator</button></li>
+          <li class="rise" style="--d:4.4"><button class="chip" data-q="AI Design Workflow"><b class="chip__hash">#</b>AI Design Workflow</button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02. 자기소개 -->
+    <section class="view view--intro" data-view="intro">
+      <div class="page page--chat">
+        <div class="qa rise" style="--d:0">
+          <p class="bubble">Information?</p>
+          <h3 class="sec-title">INFORMATION</h3>
+          <dl class="info">
+            <dt>NAME</dt><dd><b>임예빈</b> <span class="muted">Yaebin Lim</span></dd>
+            <dt>BIRTH</dt><dd>2001. 03. 20.</dd>
+            <dt>CONTACT</dt><dd><b>E-MAIL.</b> lyb0320@naver.com</dd>
+          </dl>
+          <div class="actions">
+            <button class="icon-btn sm" aria-label="복사"><svg><use href="#i-copy"/></svg></button>
+            <button class="icon-btn sm" aria-label="좋아요"><svg><use href="#i-like"/></svg></button>
+            <button class="icon-btn sm" aria-label="읽어주기"><svg><use href="#i-speaker"/></svg></button>
+            <button class="icon-btn sm" aria-label="공유"><svg><use href="#i-share"/></svg></button>
+          </div>
+        </div>
+
+        <div class="qa rise" style="--d:1.5">
+          <p class="bubble">Education?</p>
+          <h3 class="sec-title">EDUCATION</h3>
+          <dl class="info info--wide">
+            <dt>2020.03 - 2024.08</dt><dd>서울시립대학교 <span class="muted">(경영학부 졸업)</span></dd>
+            <dt>2017.03 - 2020.02</dt><dd>대원외국어고등학교 <span class="muted">(졸업)</span></dd>
+          </dl>
+          <div class="actions">
+            <button class="icon-btn sm" aria-label="복사"><svg><use href="#i-copy"/></svg></button>
+            <button class="icon-btn sm" aria-label="좋아요"><svg><use href="#i-like"/></svg></button>
+            <button class="icon-btn sm" aria-label="읽어주기"><svg><use href="#i-speaker"/></svg></button>
+            <button class="icon-btn sm" aria-label="공유"><svg><use href="#i-share"/></svg></button>
+          </div>
+        </div>
+
+        <div class="qa rise" style="--d:3">
+          <p class="bubble">Certificates?</p>
+          <h3 class="sec-title">CERTIFICATES</h3>
+          <dl class="info info--wide">
+            <dt>2025.03</dt><dd>GTQ 포토샵 1급</dd>
+            <dt>2024.09</dt><dd>워드프로세서 1급</dd>
+            <dt>2024.03</dt><dd>컴퓨터활용능력 2급</dd>
+            <dt>2022.04</dt><dd>한국사능력검정시험 1급</dd>
+          </dl>
+          <p class="info-sub">LANGUAGE PROFICIENCY</p>
+          <dl class="info info--wide info--lang">
+            <dt>2024.08 <span class="expired">(기간 만료)</span></dt><dd>TOEIC 855</dd>
+            <dt>2024.02 <span class="expired">(기간 만료)</span></dt><dd>TOEIC Speaking AL</dd>
+          </dl>
+        </div>
+
+        <div class="qa">
+          <p class="bubble">Tools?</p>
+          <h3 class="sec-title">TOOLS</h3>
+          <!-- 활용도(0~100): style="--v" 로 조절. 화면에 들어오면 막대가 채워짐 -->
+          <ul class="tools">
+            <li class="tool" style="--v:100"><img class="tool__ico" src="assets/tools/figma.svg" alt="" /><span class="tool__name">Figma</span><span class="tool__bar"><i></i></span><span class="tool__val">100</span></li>
+            <li class="tool" style="--v:95"><img class="tool__ico" src="assets/tools/photoshop.svg" alt="" /><span class="tool__name">Photoshop</span><span class="tool__bar"><i></i></span><span class="tool__val">95</span></li>
+            <li class="tool" style="--v:90"><img class="tool__ico" src="assets/tools/illustrator.svg" alt="" /><span class="tool__name">Illustrator</span><span class="tool__bar"><i></i></span><span class="tool__val">90</span></li>
+            <li class="tool" style="--v:80"><img class="tool__ico" src="assets/tools/css.svg" alt="" /><span class="tool__name">CSS</span><span class="tool__bar"><i></i></span><span class="tool__val">80</span></li>
+            <li class="tool" style="--v:100"><img class="tool__ico" src="assets/tools/claude.svg" alt="" /><span class="tool__name">Claude</span><span class="tool__bar"><i></i></span><span class="tool__val">100</span></li>
+            <li class="tool" style="--v:100"><span class="tool__ico tool__ico--theme"><img class="on-light" src="assets/tools/gpt.svg" alt="" /><img class="on-dark" src="assets/tools/gpt-white.svg" alt="" /></span><span class="tool__name">ChatGPT</span><span class="tool__bar"><i></i></span><span class="tool__val">100</span></li>
+          </ul>
+        </div>
+
+        <div class="qa">
+          <p class="bubble">Experience?</p>
+          <h3 class="sec-title">EXPERIENCE</h3>
+          <!-- 기간은 data-start / data-end(YYYY-MM)로 자동 계산 · data-end 비우면 '재직 중' + 오늘 기준 -->
+          <ul class="exp">
+            <li class="exp__item is-now" data-start="2025-11" data-end=""><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">두란노서원 플랫폼사업부 UIUX 디자이너</p></li>
+            <li class="exp__item" data-start="2025-04" data-end="2025-09"><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">봄아카데미 실무 프로젝트 기반 UIUX 모바일 웹 디자인 부트캠프 수료 <span class="muted">(Figma)</span></p></li>
+            <li class="exp__item" data-start="2024-01" data-end="2024-01"><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">Toulouse Business School (프랑스) 단기 교환학생 수료</p></li>
+            <li class="exp__item" data-start="2023-09" data-end="2023-12"><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">서울시립대학교 대학영어(Speaking) 튜터</p></li>
+            <li class="exp__item" data-start="2023-06" data-end="2023-07"><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">(주)코스알엑스 미니인턴 수료</p></li>
+            <li class="exp__item" data-start="2023-06" data-end="2023-06"><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">DB인재개발원 기업경영 체험스쿨 수료</p></li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="chatbar chatbar--dock js-search" role="search">
+        <div class="chatbar__inner">
+          <span class="orb" aria-hidden="true"></span>
+          <input class="chatbar__input" type="text" placeholder="궁금한 점을 물어보세요. (예: 학력, 자격증, 툴, 경력)" aria-label="질문 입력" />
+          <button class="chatbar__send" type="submit" aria-label="검색"><svg><use href="#i-search"/></svg></button>
+        </div>
+      </form>
+    </section>
+
+    <!-- 03/04. 프로젝트 -->
+    <section class="view view--projects" data-view="projects">
+      <div class="page">
+        <header class="page-head rise" style="--d:0">
+          <h2>PROJECTS</h2>
+          <div class="seg seg--icon" id="layoutSeg" role="tablist" aria-label="보기 방식">
+            <span class="seg__thumb"></span>
+            <button class="seg__btn is-active" data-layout="grid" role="tab" aria-selected="true" aria-label="폴더형"><svg><use href="#i-grid"/></svg></button>
+            <button class="seg__btn" data-layout="list" role="tab" aria-selected="false" aria-label="목록형"><svg><use href="#i-list"/></svg></button>
+          </div>
+        </header>
+        <div class="cards cards--grid" id="projectCards"></div>
+        <header class="sub-head rise" style="--d:2">
+          <h3>Past Projects</h3>
+          <p>부트캠프에서 개인 · 팀으로 진행한 콘셉트 작업</p>
+        </header>
+        <div class="cards cards--grid" id="pastCards"></div>
+      </div>
+    </section>
+
+    <!-- 검색 결과 없음 -->
+    <section class="view view--noresult" data-view="noresult">
+      <div class="noresult">
+        <span class="noresult__ico rise" style="--d:0"><svg><use href="#i-search"/></svg></span>
+        <h2 class="noresult__title rise" style="--d:1"><b id="noresultQ"></b>에 대한 검색 결과가 없습니다.</h2>
+        <p class="noresult__sub rise" style="--d:2">다른 키워드로 물어보거나, 아래 메뉴에서 찾아보세요.</p>
+        <div class="noresult__links rise" style="--d:3">
+          <button class="chip" data-go="intro"><b class="chip__hash">#</b>ABOUT ME</button>
+          <button class="chip" data-go="projects"><b class="chip__hash">#</b>PROJECTS</button>
+          <button class="chip" data-go="career"><b class="chip__hash">#</b>RESUME</button>
+        </div>
+        <form class="chatbar js-search rise" style="--d:4" role="search">
+          <div class="chatbar__inner">
+            <span class="orb" aria-hidden="true"></span>
+            <input class="chatbar__input" type="text" placeholder="다시 검색해 보세요. (예: 학력, 프로젝트, 경력)" aria-label="질문 입력" />
+            <button class="chatbar__send" type="submit" aria-label="검색"><svg><use href="#i-search"/></svg></button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 05. WORK PORTFOLIO : 제목 텍스트 자체가 탭 (선택 = 진하게 / 미선택 = 연하게) -->
+    <section class="view view--career" data-view="career">
+      <div class="page page--career">
+        <header class="wp-tabs rise" style="--d:0" role="tablist" aria-label="WORK PORTFOLIO">
+          <button class="wp-tab is-active" data-mode="career" role="tab" aria-selected="true">
+            <span class="wp-tab__title">CAREER SUMMARY</span>
+            <span class="wp-tab__desc">경력 및 주요 업무, 성과</span>
+          </button>
+          <button class="wp-tab" data-mode="portfolio" role="tab" aria-selected="false">
+            <span class="wp-tab__title">PROJECT PORTFOLIO</span>
+            <span class="wp-tab__desc">프로젝트별 디자인 결과물</span>
+          </button>
+        </header>
+
+        <!-- CAREER SUMMARY : PDF 각 쪽을 이미지로 (A4 비율, 세로로 이어짐)
+             교체 시 assets/career/page-N.jpg 와 assets/docs/ 의 PDF 만 바꾸면 됨 -->
+        <div class="career-pane is-active" data-pane="career">
+          <div class="cv-pages">
+            <img class="cv-page" src="assets/career/page-1.jpg" alt="CAREER SUMMARY 1쪽" loading="eager" style="--n:0" />
+            <img class="cv-page" src="assets/career/page-2.jpg" alt="CAREER SUMMARY 2쪽" loading="lazy" style="--n:1" />
+            <img class="cv-page" src="assets/career/page-3.jpg" alt="CAREER SUMMARY 3쪽" loading="lazy" style="--n:2" />
+          </div>
+          <a class="cv-download" href="assets/docs/YaebinLim_CareerSummary.pdf" download><svg><use href="#i-pdf"/></svg>PDF 다운로드</a>
+        </div>
+
+        <!-- PROJECT PORTFOLIO : 포트폴리오 덱(26장)을 슬라이드 이미지로 (assets/portfolio/slide-NN.jpg) -->
+        <div class="career-pane career-pane--ppt" data-pane="portfolio">
+          <div class="deck deck--compact" id="careerDeck"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 06. 프로젝트 상세 (라이트 모드 전용) -->
+  <section class="detail" id="detail" aria-label="프로젝트 상세">
+    <header class="detail__bar">
+      <button class="icon-btn" data-action="back" aria-label="목록으로"><svg><use href="#i-chev-left"/></svg></button>
+      <p class="detail__title"><b id="detailTitle">ToGather</b></p>
+      <div class="glass-actions" role="toolbar" aria-label="보기 도구">
+        <button class="glass-btn" data-action="slideshow"><svg><use href="#i-slideshow"/></svg><span>슬라이드쇼</span></button>
+        <!-- PDF : data-pdf-src 에 파일 경로가 들어오면 다운로드. 개발 구현 예정 -->
+        <button class="glass-btn" data-action="export-pdf" data-pdf-src=""><svg><use href="#i-pdf"/></svg><span>PDF 저장</span></button>
+      </div>
+    </header>
+    <div class="deck deck--detail" id="detailDeck"></div>
+  </section>
+
+  <!-- 슬라이드쇼 (전체 화면) -->
+  <div class="show" id="show" aria-hidden="true" role="dialog" aria-label="슬라이드쇼">
+    <div class="show__stage"><div class="show__slide" id="showSlide"></div></div>
+    <div class="show__ui">
+      <button class="show__btn" data-show="prev" aria-label="이전"><svg><use href="#i-chev-left"/></svg></button>
+      <span class="show__count" id="showCount">1 / 5</span>
+      <button class="show__btn" data-show="next" aria-label="다음"><svg><use href="#i-chev-right"/></svg></button>
+    </div>
+    <button class="show__btn show__close" data-show="close" aria-label="닫기 (ESC)"><svg><use href="#i-close"/></svg></button>
+    <span class="show__progress"><i id="showProgress"></i></span>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
