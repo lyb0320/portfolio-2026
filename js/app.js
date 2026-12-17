@@ -31,6 +31,8 @@
     }));
 
   // featured : 대표(실서비스) 프로젝트 / past : 부트캠프 콘셉트 작업
+  // strip : 슬라이드 대신 세로로 이어지는 이미지 (js/strips.js). proto : Figma 프로토타입 링크
+  const STRIPS = window.PROJECT_STRIPS || {};
   const PROJECTS = [
     {
       id: 'togather', art: 'linear-gradient(150deg,#6F86F2 0%,#A99CF7 45%,#E9DDFF 100%)', files: [{ img: '', color: '#8EA2FF' }, { img: '', color: '#B3A3FF' }, { img: '', color: '#D6DEFF' }], name: 'ToGather', featured: true,
@@ -38,11 +40,18 @@
       thumb: 'linear-gradient(135deg,#DDE6FF,#F3E9FF)',
       slides: makeSlides({ 0: { side: ['Live Service · Responsive Web<br>2026.12 출시 예정'], meta: ['Live Service', 'Responsive Web', '2026.12 출시 예정'] } }),
     },
-    { id: 'whipped', art: 'linear-gradient(150deg,#F29A86 0%,#F7C3A6 50%,#FFEBDD 100%)', files: [{ img: '', color: '#FF9F87' }, { img: '', color: '#FFC39C' }, { img: '', color: '#FFE1CF' }], name: 'Whipped', meta: 'Adaptive Web Design', thumb: 'linear-gradient(135deg,#FFF1DA,#FFE2E6)', slides: makeSlides() },
+    { id: 'whipped', art: 'linear-gradient(150deg,#F29A86 0%,#F7C3A6 50%,#FFEBDD 100%)', files: [{ img: '', color: '#FF9F87' }, { img: '', color: '#FFC39C' }, { img: '', color: '#FFE1CF' }], name: 'Whipped', meta: 'Adaptive Web Design', thumb: 'linear-gradient(135deg,#FFF1DA,#FFE2E6)',
+      strip: STRIPS.whipped, proto: 'https://www.figma.com/proto/WfSEyJReoxkMN7fYfJUlx5/%EC%A0%81%EC%9D%91%ED%98%95%EC%9B%B9_%EC%9E%84%EC%98%88%EB%B9%88?page-id=155%3A834&node-id=155-835&viewport=-454%2C351%2C0.23&t=7hfaFGKJDXkBJoTh-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=155%3A835&show-proto-sidebar=1',
+      credit: ['ls.graphics', 'mockupworld.co'] },
     { id: 'hanwha', art: 'linear-gradient(150deg,#F08C3C 0%,#F6B67A 50%,#FFE7CF 100%)', files: [{ img: '', color: '#FFB066' }, { img: '', color: '#FFCB8F' }, { img: '', color: '#FFE5C4' }], name: 'Hanwha Solutions', meta: 'Responsive Web Design', thumb: 'linear-gradient(135deg,#FFE7D6,#FFF4E2)', slides: makeSlides() },
-    { id: 'duok', art: 'linear-gradient(150deg,#58C46A 0%,#8ED7C4 50%,#DDF3FF 100%)', files: [{ img: '', color: '#86D98A' }, { img: '', color: '#8FD3F0' }, { img: '', color: '#C6EED8' }], name: 'Duo_K (Duolingo)', meta: 'App Design', thumb: 'linear-gradient(135deg,#E2F7DA,#DDF1FF)', slides: makeSlides() },
-    { id: 'moatori', art: 'linear-gradient(150deg,#8C7BF0 0%,#9FB7F7 50%,#E2EEFF 100%)', files: [{ img: '', color: '#A796FF' }, { img: '', color: '#9EBBFF' }, { img: '', color: '#D3DDFF' }], name: 'MoaTori', meta: 'App Design', thumb: 'linear-gradient(135deg,#EDE6FF,#E2F0FF)', slides: makeSlides() },
-    { id: 'peripera-ottogi', art: 'linear-gradient(150deg,#F27AA0 0%,#F8C27C 55%,#FFF2CF 100%)', files: [{ img: '', color: '#FF97B7' }, { img: '', color: '#FFD27A' }, { img: '', color: '#FFD3E0' }], name: 'Peripera × Ottogi', meta: 'Promotion Design', thumb: 'linear-gradient(135deg,#FFE3EC,#FFF6D6)', slides: makeSlides() },
+    { id: 'duok', art: 'linear-gradient(150deg,#58C46A 0%,#8ED7C4 50%,#DDF3FF 100%)', files: [{ img: '', color: '#86D98A' }, { img: '', color: '#8FD3F0' }, { img: '', color: '#C6EED8' }], name: 'Duo_K (Duolingo)', meta: 'App Design', thumb: 'linear-gradient(135deg,#E2F7DA,#DDF1FF)',
+      strip: STRIPS.duok, proto: 'https://www.figma.com/proto/wjdI5ebTw0vnhsWcDEV9fX/%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0--Duo-K?page-id=1015%3A9172&node-id=1015-13020&viewport=169%2C476%2C0.09&t=c4KCunkiNFVxtsDd-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1229%3A8793',
+      credit: ['blog.duolingo.com'] },
+    { id: 'moatori', art: 'linear-gradient(150deg,#8C7BF0 0%,#9FB7F7 50%,#E2EEFF 100%)', files: [{ img: '', color: '#A796FF' }, { img: '', color: '#9EBBFF' }, { img: '', color: '#D3DDFF' }], name: 'MoaTori', meta: 'App Design', thumb: 'linear-gradient(135deg,#EDE6FF,#E2F0FF)',
+      strip: STRIPS.moatori, proto: 'https://www.figma.com/proto/iLlfGEo0zc5xotLjXH5fVk/-%EB%AA%A8%EC%95%84%ED%86%A0%EB%A6%AC--%EA%B0%80%EA%B3%84%EB%B6%80%EC%95%B1?page-id=1816%3A33766&node-id=1816-36124&viewport=1042%2C721%2C0.07&t=Kv2Bwsp5O9PkG4PR-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1816%3A36124',
+      credit: ['ls.graphics'] },
+    { id: 'peripera-ottogi', art: 'linear-gradient(150deg,#F27AA0 0%,#F8C27C 55%,#FFF2CF 100%)', files: [{ img: '', color: '#FF97B7' }, { img: '', color: '#FFD27A' }, { img: '', color: '#FFD3E0' }], name: 'Peripera × Ottogi', meta: 'Promotion Design', thumb: 'linear-gradient(135deg,#FFE3EC,#FFF6D6)',
+      strip: STRIPS['peripera-ottogi'], credit: ['facebook.com/periperakr', 'insight.co.kr'] },
   ];
 
   // 경력기술서 PPT : Resume 덱을 이미지로 내보낸 슬라이드 (assets/resume/). 교체 시 파일만 바꾸면 됨
@@ -319,6 +328,63 @@
   }
 
   /* ---------------------------------------------------------------
+     STRIP VIEWER : 이미지를 세로로 이어 붙이고, 썸네일은 해당 구간으로 스크롤
+     --------------------------------------------------------------- */
+  function createStrip(root, p) {
+    const st = p.strip, secs = st.sections;
+    const rail = secs.length > 0;
+    root.classList.toggle('deck--norail', !rail);
+    root.innerHTML = `
+      ${rail ? `<nav class="deck__rail" aria-label="섹션 목록">
+        ${secs.map((s, i) => `
+          <button class="thumb" data-i="${i}" aria-label="${i + 1}. ${s.title}" title="${s.title}">
+            <span class="thumb__n">${i + 1}</span><span class="thumb__card thumb__card--img"><img src="${s.thumb}" alt="" loading="lazy" /></span>
+          </button>`).join('')}
+      </nav>` : ''}
+      <div class="deck__stage">
+        <div class="deck__inner">
+          <div class="strip">
+            ${st.parts.map(([src, h], i) => `<img class="strip__part" src="${src}" width="${st.w}" height="${h}" alt="${i === 0 ? p.name : ''}" ${i < 2 ? '' : 'loading="lazy"'} decoding="async" />`).join('')}
+          </div>
+          ${p.credit ? `<p class="strip__credit">이미지 출처 · ${p.credit.join(' · ')}</p>` : ''}
+        </div>
+      </div>`;
+    const stage = $('.deck__stage', root);
+    const strip = $('.strip', root);
+    const thumbs = $$('.thumb', root);
+    stage.scrollTop = 0;
+    const topOf = (i) => strip.getBoundingClientRect().top - stage.getBoundingClientRect().top + stage.scrollTop + secs[i].y * strip.clientWidth;
+    let active = -1, lockUntil = 0;
+    function setActive(i) {
+      if (i === active || !thumbs[i]) return;
+      active = i;
+      thumbs.forEach((t, n) => t.classList.toggle('is-active', n === i));
+      thumbs[i].scrollIntoView({ block: 'nearest' });
+    }
+    function go(i) {
+      i = clamp(i, 0, secs.length - 1);
+      setActive(i);
+      lockUntil = performance.now() + 900;
+      stage.scrollTo({ top: Math.max(0, topOf(i) - 12), behavior: reduce ? 'auto' : 'smooth' });
+    }
+    let raf = 0;
+    stage.addEventListener('scroll', () => {
+      if (!rail || raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        if (performance.now() < lockUntil) return;
+        const line = stage.scrollTop + stage.clientHeight * 0.3;
+        let i = 0;
+        for (let n = 0; n < secs.length; n++) if (topOf(n) <= line) i = n;
+        setActive(i);
+      });
+    }, { passive: true });
+    thumbs.forEach((t) => t.addEventListener('click', () => go(+t.dataset.i)));
+    if (rail) setActive(0);
+    return { go, strip: true };
+  }
+
+  /* ---------------------------------------------------------------
      SLIDESHOW
      --------------------------------------------------------------- */
   const show = $('#show');
@@ -371,8 +437,21 @@
   function openDetail(id) {
     const p = PROJECTS.find((x) => x.id === id) || PROJECTS[0];
     $('#detailTitle').textContent = p.name;
-    detailDeck = createDeck($('#detailDeck'), p.slides, {
-    });
+    const root = $('#detailDeck');
+    // strip 프로젝트 : 슬라이드쇼 / PDF 대신 Prototype 링크(있을 때만)
+    $('#detail [data-action="slideshow"]').hidden = !!p.strip;
+    $('#detail [data-action="export-pdf"]').hidden = !!p.strip;
+    const proto = $('#detailProto');
+    proto.hidden = !p.proto;
+    proto.href = p.proto || '#';
+    if (p.strip) {
+      detailDeck = null;
+      createStrip(root, p);
+    } else {
+      root.classList.remove('deck--norail');
+      detailDeck = createDeck(root, p.slides, {
+      });
+    }
     app.classList.add('is-detail');
     // 다크에서 진입해도 라이트로 — instant 가 아니라 천천히 밝아지게
     if (html.dataset.theme === 'dark') applyTheme('light', { dur: 1200, persist: false });
@@ -477,7 +556,7 @@
   let corpus = '';
   function buildCorpus() {
     const parts = [$('#main').textContent, RESUME_TEXT];
-    PROJECTS.forEach((p) => parts.push(p.name, p.meta, p.tag || '', ...p.slides.map((s) => s.title)));
+    PROJECTS.forEach((p) => parts.push(p.name, p.meta, p.tag || '', ...(p.strip ? p.strip.sections : p.slides).map((s) => s.title)));
     CAREER_SLIDES.forEach((s) => parts.push(s.title));
     corpus = norm(parts.join(' '));
   }
