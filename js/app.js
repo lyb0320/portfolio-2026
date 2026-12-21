@@ -31,6 +31,7 @@
     }));
 
   // featured : 대표(실서비스) 프로젝트 / past : 부트캠프 콘셉트 작업
+  // link : 상세 화면 대신 바로 열리는 사이트 (새 탭)
   // strip : 슬라이드 대신 세로로 이어지는 이미지 (js/strips.js). proto : Figma 프로토타입 링크
   const STRIPS = window.PROJECT_STRIPS || {};
   const PROJECTS = [
@@ -43,7 +44,8 @@
     { id: 'whipped', art: 'linear-gradient(150deg,#F29A86 0%,#F7C3A6 50%,#FFEBDD 100%)', files: [{ img: '', color: '#FF9F87' }, { img: '', color: '#FFC39C' }, { img: '', color: '#FFE1CF' }], name: 'Whipped', meta: 'Adaptive Web Design', thumb: 'linear-gradient(135deg,#FFF1DA,#FFE2E6)',
       strip: STRIPS.whipped, proto: 'https://www.figma.com/proto/WfSEyJReoxkMN7fYfJUlx5/%EC%A0%81%EC%9D%91%ED%98%95%EC%9B%B9_%EC%9E%84%EC%98%88%EB%B9%88?page-id=155%3A834&node-id=155-835&viewport=-454%2C351%2C0.23&t=7hfaFGKJDXkBJoTh-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=155%3A835&show-proto-sidebar=1',
       credit: ['ls.graphics', 'mockupworld.co'] },
-    { id: 'hanwha', art: 'linear-gradient(150deg,#F08C3C 0%,#F6B67A 50%,#FFE7CF 100%)', files: [{ img: '', color: '#FFB066' }, { img: '', color: '#FFCB8F' }, { img: '', color: '#FFE5C4' }], name: 'Hanwha Solutions', meta: 'Responsive Web Design', thumb: 'linear-gradient(135deg,#FFE7D6,#FFF4E2)', slides: makeSlides() },
+    { id: 'hanwha', art: 'linear-gradient(150deg,#F08C3C 0%,#F6B67A 50%,#FFE7CF 100%)', files: [{ img: '', color: '#FFB066' }, { img: '', color: '#FFCB8F' }, { img: '', color: '#FFE5C4' }], name: 'Hanwha Solutions', meta: 'Responsive Web Design', thumb: 'linear-gradient(135deg,#FFE7D6,#FFF4E2)',
+      link: 'hanwha/', slides: makeSlides() },
     { id: 'duok', art: 'linear-gradient(150deg,#58C46A 0%,#8ED7C4 50%,#DDF3FF 100%)', files: [{ img: '', color: '#86D98A' }, { img: '', color: '#8FD3F0' }, { img: '', color: '#C6EED8' }], name: 'Duo_K (Duolingo)', meta: 'App Design', thumb: 'linear-gradient(135deg,#E2F7DA,#DDF1FF)',
       strip: STRIPS.duok, proto: 'https://www.figma.com/proto/wjdI5ebTw0vnhsWcDEV9fX/%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0--Duo-K?page-id=1015%3A9172&node-id=1015-13020&viewport=169%2C476%2C0.09&t=c4KCunkiNFVxtsDd-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1229%3A8793',
       credit: ['blog.duolingo.com'] },
@@ -150,10 +152,11 @@
   /* ---------------------------------------------------------------
      PROJECT CARDS
      --------------------------------------------------------------- */
+  const projHref = (p) => p.link ? `href="${p.link}" target="_blank" rel="noopener"` : `href="#project/${p.id}"`;
   const cardsEl = $('#projectCards');
   const pastEl = $('#pastCards');
   const cardHTML = (p, n) => `
-      <a class="card${p.featured ? ' card--featured' : ''}" href="#project/${p.id}" style="--n:${n};--thumb:${p.thumb}">
+      <a class="card${p.featured ? ' card--featured' : ''}" ${projHref(p)} style="--n:${n};--thumb:${p.thumb}">
         <div class="card__thumb"></div>
         <div class="card__body">
           <p class="card__name">${p.name}<span class="card__tag${p.tag ? ' card__tag--live' : ''}">${p.tag || 'Concept'}</span>${p.note ? `<span class="card__note">${p.note}</span>` : ''}</p>
@@ -182,7 +185,7 @@
     }).join('');
     const tag = `<span class="gf-tag${p.tag ? ' gf-tag--live' : ''}">${p.tag || 'Concept'}</span>`;
     return `
-      <a class="gf" href="#project/${p.id}" style="--n:${n}" aria-label="${p.name} 프로젝트 열기">
+      <a class="gf" ${projHref(p)} style="--n:${n}" aria-label="${p.name} ${p.link ? '사이트 새 탭으로 열기' : '프로젝트 열기'}">
         <span class="gf-stage">
           <span class="gf-tilt">
             <span class="gf-shadow"></span>
@@ -222,6 +225,12 @@
       });
       el.addEventListener('pointerleave', () => { px = 0; py = 0; if (!raf) raf = requestAnimationFrame(write); });
       el.addEventListener('click', (ev) => {
+        if (el.target === '_blank') {
+          // 바로 열리는 사이트 : 새 탭은 기본 동작으로 열고, 폴더는 잠깐 열렸다 닫힘
+          el.dataset.open = '';
+          setTimeout(() => { delete el.dataset.open; }, 1200);
+          return;
+        }
         ev.preventDefault();
         if (el.dataset.open !== undefined) return;
         el.dataset.open = '';
@@ -436,6 +445,7 @@
   let detailDeck = null;
   function openDetail(id) {
     const p = PROJECTS.find((x) => x.id === id) || PROJECTS[0];
+    if (p.link) { location.replace(p.link); return; }
     $('#detailTitle').textContent = p.name;
     const root = $('#detailDeck');
     // strip 프로젝트 : 슬라이드쇼 / PDF 대신 Prototype 링크(있을 때만)

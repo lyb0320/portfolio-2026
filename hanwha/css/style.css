@@ -1,0 +1,44 @@
+/* text */
+.main_title { font-size: 64px; font-family: 'HanwhaGothicEL', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -4px; }
+
+.contents_title_large { font-size: 40px; font-family: 'HanwhaL', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -1px; }
+.contents_title_medium { font-size: 24px; font-family: 'HanwhaGothicB', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -1px; line-height: 136%; color: #FFF;}
+.contents_title_small { font-size: 20px; font-family: 'HanwhaGothicR', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -1px; line-height: 200%; }
+.contents_title_xsmall { font-size: 18px; font-family: 'HanwhaGothicB', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -0.2px; line-height: 130%; }
+
+.contents_article_xxlarge { font-size: 69px; font-family: 'HanwhaGothicR', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -2.5px; line-height: 140%; color: #FFF;  }
+.contents_article_xlarge { font-size: 49px; font-family: 'HanwhaGothicB', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -2.5px; color: #FFF; }
+.contents_article_large { font-size: 24px; font-family: 'HanwhaGothicR', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -1.4px; line-height: 170%; }
+.contents_article_medium { font-size: 20px; font-family: 'HanwhaGothicL', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -1.4px; line-height: 130%; }
+.contents_article_small { font-size: 18px; font-family: 'HanwhaGothicL', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -1px; line-height: 140%; }
+
+
+/* btn */
+.main_btn { 
+    width: fit-content; height: fit-content; display: flex; flex-wrap: wrap; gap: 18px; 
+    padding: 12px 28px; border-radius: 30px; box-sizing: border-box; cursor: pointer; align-items: center; 
+    color: #FFF; background: #F37321; transition: .3s;
+}
+.main_btn img { height: 12px; width: 12px; }
+.main_btn:hover { color: #fff; background: #000; }
+
+
+.contents .btn { display: flex; flex-wrap: wrap; gap: 0; }
+.contents .btn_title { 
+    width: fit-content; height: fit-content; padding: 18px 42px; border-radius: 100px; box-sizing: border-box;
+    font-size: 16px; font-family: 'HanwhaGothicL', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; letter-spacing: -1px; text-align: center;
+    background: #ECECEC; cursor: pointer; transition: .3s;
+}
+.contents .btn_title:hover { color: #fff; background: #000; }
+.contents .btn_arrow { 
+    width: fit-content; height: fit-content; padding: 18px 18px; border-radius: 100px; box-sizing: border-box; 
+    background: #F89B6C; cursor: pointer; transition: .3s;
+ }
+.contents .btn_arrow:hover { background: #000; }
+
+
+footer .btn { 
+    width: fit-content; height: fit-content; display: flex; flex-wrap: wrap; gap: 100px; background: #FFF;
+    padding: 15px 20px; border-radius: 10px; box-sizing: border-box; cursor: pointer; align-items: center; transition: .3s;
+}
+
