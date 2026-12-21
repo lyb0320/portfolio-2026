@@ -17,7 +17,9 @@
         '.qcells .contents_btm > div',
         '.insight .contents_btm > div',
         '.qenergy .contents_btm > div',
-        '.news_list'
+        '.news_list',
+        /* 회사소개 */
+        '.sub_main_box', '.vision_row', '.vision_biz > .biz_box', '.ci_logo', '.ci_box_wrap > .ci_box', '.data_box_wrap > .data_box'
     ];
     var els = [];
     targets.forEach(function (sel) {
@@ -39,6 +41,25 @@
             });
         }, { threshold: 0.15 });
         els.forEach(function (el) { io.observe(el); });
+    }
+
+    /* ---------- 헤더 : 스크롤하면 흰색 블러 배경 + 글씨/아이콘 검정 ---------- */
+    var header = document.querySelector('.site_header');
+    if (header) {
+        var logo = header.querySelector('[data-scrolled-src]');
+        var logoTop = logo && logo.getAttribute('src');
+        var logoScrolled = logo && logo.getAttribute('data-scrolled-src');
+        if (logoScrolled) { var pre = new Image(); pre.src = logoScrolled; }
+        var scrolled = null;
+        var onScroll = function () {
+            var s = window.scrollY > 10;
+            if (s === scrolled) return;
+            scrolled = s;
+            header.classList.toggle('is-scrolled', s);
+            if (logo && logoScrolled) logo.setAttribute('src', s ? logoScrolled : logoTop);
+        };
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
     }
 
     /* ---------- 2. ESG 캐러셀 ----------

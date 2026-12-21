@@ -1,0 +1,92 @@
+/* =========================================================
+   company.css : 회사소개 > 회사개요 (Figma: sub_hanwha)
+   ========================================================= */
+.sub_page { background: #FFF; }
+.sub { width: 1920px; margin: 0 auto; padding-top: 86px; display: flex; flex-direction: column; align-items: center; gap: 268px; }
+
+/* ---------- 헤더 ---------- */
+.sub_header {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: 86px; padding: 0 48px; box-sizing: border-box;
+    display: flex; align-items: center; justify-content: space-between;
+}
+.sub_header .logo { line-height: 0; }
+.sub_gnb_logo { width: 172px; height: 50px; }
+.sub_gnb { position: absolute; left: 50%; top: 17px; transform: translateX(-50%); }
+.sub_gnb ul { display: flex; gap: 64px; align-items: center; }
+.sub_gnb li a {
+    display: block; padding: 6px; text-align: center; border-bottom: 3px solid transparent;
+    font-family: 'HanwhaR', 'Pretendard Variable', Pretendard, sans-serif; font-size: 18px; line-height: 32px; letter-spacing: -0.2px; color: #000;
+    transition: color .3s, border-color .3s;
+}
+.sub_gnb li.is-active a, .sub_gnb li a:hover { color: #F37321; border-bottom-color: #F37321; }
+.sub_search { width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; line-height: 0; }
+.sub_search img { width: 24px; height: 24px; }
+
+/* ---------- 회사개요 ---------- */
+.sub_main { width: 1824px; margin-top: 112px; display: flex; flex-direction: column; gap: 26px; }
+.sub_main_title { font-family: 'HanwhaR', 'Pretendard Variable', Pretendard, sans-serif; font-weight: normal; font-size: 44px; letter-spacing: -2px; color: #000; }
+.sub_main_box { display: flex; flex-direction: column; gap: 26px; }
+.breadcrumb { display: flex; align-items: center; gap: 20px; font-family: 'HanwhaGothicL', 'Pretendard Variable', Pretendard, sans-serif; font-size: 18px; letter-spacing: -1px; color: #818181; }
+.breadcrumb a { color: #818181; transition: color .3s; }
+.breadcrumb a:hover { color: #F37321; }
+.breadcrumb strong { font-family: 'HanwhaGothicR', 'Pretendard Variable', Pretendard, sans-serif; font-weight: normal; color: #F37321; }
+.breadcrumb_arrow { width: 12px; height: 24px; }
+.main_box_img {
+    height: 385px; padding: 50px 60px; box-sizing: border-box; border-radius: 15px; display: flex; align-items: flex-end;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, .35) 100%), url(../images/sub/main_box_img.jpg) no-repeat 50% 50% / cover, #2a3550;
+}
+.main_box_img p { font-family: 'HanwhaGothicR', 'Pretendard Variable', Pretendard, sans-serif; font-size: 32px; line-height: 1.7; letter-spacing: -2px; color: #FFF; }
+
+/* ---------- 섹션 공통 제목 ---------- */
+.sub_section { width: 1400px; display: flex; flex-direction: column; gap: 60px; }
+.sub .sub_title_wrap { width: 100%; display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center; letter-spacing: -1px; }
+.sub_title { font-family: 'HanwhaR', 'Pretendard Variable', Pretendard, sans-serif; font-size: 40px; color: #000; }
+.sub_desc { font-family: 'HanwhaGothicL', 'Pretendard Variable', Pretendard, sans-serif; font-size: 18px; line-height: 1.46; color: #818181; }
+
+/* ---------- 비전 · 미션 ---------- */
+.vision_contents { display: flex; flex-direction: column; gap: 35px; }
+.vision_row { display: flex; gap: 30px; align-items: flex-start; }
+.vision_row--indent { padding-left: 80px; }
+.vision_title {
+    flex: 0 0 225px; height: 225px; box-sizing: border-box; border: 2px solid #F37321; border-radius: 200px;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-family: 'HanwhaR', 'Pretendard Variable', Pretendard, sans-serif; font-size: 26px; line-height: 1.3; letter-spacing: -1px; color: #F37321;
+}
+.vision_article {
+    flex: 1; height: 225px; box-sizing: border-box; padding: 0 80px; border: 2px solid #ECECEC; border-radius: 200px;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-family: 'HanwhaGothicL', 'Pretendard Variable', Pretendard, sans-serif; font-size: 22px; line-height: 1.46; letter-spacing: -1px; color: #818181;
+}
+.vision_biz { flex: 1; display: flex; align-items: center; padding-right: 20px; }
+.biz_box {
+    flex: 1; height: 225px; margin-right: -20px; box-sizing: border-box; padding: 0 30px; border: 2px solid #ECECEC; border-radius: 200px; background: #FFF;
+    display: flex; flex-direction: column; gap: 10px; align-items: center; justify-content: center; text-align: center; letter-spacing: -1px;
+}
+.biz_title { font-family: 'HanwhaGothicR', 'Pretendard Variable', Pretendard, sans-serif; font-size: 22px; line-height: 1.35; color: #404040; }
+.biz_desc { font-family: 'HanwhaGothicL', 'Pretendard Variable', Pretendard, sans-serif; font-size: 18px; line-height: 1.46; color: #818181; }
+.vision_title, .vision_article, .biz_box { transition: border-color .35s ease, transform .35s ease, box-shadow .35s ease, opacity .9s cubic-bezier(.22, .8, .24, 1) var(--d, 0s), translate .9s cubic-bezier(.22, .8, .24, 1) var(--d, 0s); }
+.vision_article:hover, .biz_box:hover { border-color: #FBB584; transform: translateY(-6px); box-shadow: 0 18px 30px -22px rgba(243, 115, 33, .45); position: relative; z-index: 1; }
+
+/* ---------- CI 소개 ---------- */
+.ci { width: 100%; padding: 180px 0; background: #F7F7F7; display: flex; flex-direction: column; gap: 60px; align-items: center; }
+.ci .sub_title_wrap { width: 1400px; }
+.ci_contents { width: 1400px; display: flex; gap: 120px; align-items: flex-start; justify-content: center; }
+.ci_logo { width: 321px; height: 289px; flex: 0 0 auto; }
+.ci_box_wrap { flex: 1; display: flex; gap: 56px; }
+.ci_box { flex: 1; display: flex; flex-direction: column; gap: 20px; }
+.ci_box_title { padding: 20px 0; border-bottom: 1px solid #F37321; text-align: center; font-family: 'HanwhaGothicR', 'Pretendard Variable', Pretendard, sans-serif; font-size: 22px; line-height: 1.35; letter-spacing: -1px; color: #000; }
+.ci_box_desc { text-align: center; font-family: 'HanwhaGothicL', 'Pretendard Variable', Pretendard, sans-serif; font-size: 18px; line-height: 1.46; letter-spacing: -1px; color: #818181; }
+
+/* ---------- 회사소개자료 ---------- */
+.data_box_wrap { display: flex; gap: 30px; }
+.data_box { flex: 1; padding: 40px; border-top: 2px solid #ECECEC; border-bottom: 2px solid #ECECEC; display: flex; flex-direction: column; gap: 30px; }
+.data_title { text-align: center; font-family: 'HanwhaGothicR', 'Pretendard Variable', Pretendard, sans-serif; font-size: 20px; line-height: 1.3; letter-spacing: -1px; color: #000; }
+.data_img { height: 200px; box-sizing: border-box; border: 1px solid #FBB584; border-radius: 15px; background: #FFF; display: flex; align-items: center; justify-content: center; overflow: hidden; transition: transform .35s ease, box-shadow .35s ease; }
+.data_img img { width: 100%; height: 100%; object-fit: cover; }
+.data_box:hover .data_img { transform: translateY(-6px); box-shadow: 0 18px 30px -20px rgba(243, 115, 33, .5); }
+.data_down { display: flex; align-items: center; justify-content: space-between; padding: 0 8px; font-family: 'HanwhaGothicL', 'Pretendard Variable', Pretendard, sans-serif; font-size: 18px; letter-spacing: -1px; color: #FBB584; transition: color .3s; }
+.data_down img { width: 24px; height: 24px; transition: transform .3s; }
+.data_down:hover { color: #F37321; }
+.data_down:hover img { transform: translateY(2px); }
+
+.sub footer { width: 100%; box-sizing: border-box; }

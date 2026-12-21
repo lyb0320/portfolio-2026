@@ -59,3 +59,20 @@
     .reveal { opacity: 1; translate: none; transition: none; }
     .esg_contents .esg_circle { transition: none; }
 }
+
+/* ---------- 4. 헤더 : 위에 고정 + 스크롤하면 흰색 블러 배경 ---------- */
+.site_header {
+    border-bottom: 1px solid rgba(255, 255, 255, .15);
+    transition: background-color .45s ease, border-color .45s ease, backdrop-filter .45s ease, -webkit-backdrop-filter .45s ease;
+}
+.main .header.site_header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; }
+.site_header.is-scrolled {
+    background-color: rgba(255, 255, 255, .72);
+    backdrop-filter: blur(16px) saturate(160%); -webkit-backdrop-filter: blur(16px) saturate(160%);
+    border-bottom-color: rgba(0, 0, 0, .07);
+}
+/* 메인 : 흰 글씨 → 검정 글씨, 흰 아이콘 → 검정 아이콘 */
+.main .header .gnb ul li a, .main .header .header_menu img, .main .header .gnb_logo { transition: color .45s ease, filter .45s ease, opacity .3s ease; }
+.main .header.is-scrolled .gnb ul li a { color: #000; }
+.main .header.is-scrolled .gnb ul li a:hover { color: #F37321; }
+.main .header.is-scrolled .header_menu img { filter: invert(1); }

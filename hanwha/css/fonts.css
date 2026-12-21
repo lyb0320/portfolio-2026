@@ -1,0 +1,9 @@
+/* 한화체 · 한화고딕 웹폰트 (fonts/*.woff2, 자주 쓰는 한글 2,350자 + 영문) */
+@font-face { font-family: 'HanwhaGothicB'; src: url('../fonts/04HanwhaGothicB.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'HanwhaGothicR'; src: url('../fonts/05HanwhaGothicR.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'HanwhaGothicL'; src: url('../fonts/06HanwhaGothicL.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'HanwhaGothicEL'; src: url('../fonts/07HanwhaGothicEL.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'HanwhaGothicT'; src: url('../fonts/08HanwhaGothicT.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'HanwhaB'; src: url('../fonts/01HanwhaB.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'HanwhaR'; src: url('../fonts/02HanwhaR.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'HanwhaL'; src: url('../fonts/03HanwhaL.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; }
