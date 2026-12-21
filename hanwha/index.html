@@ -8,7 +8,8 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
         <link href="css/index.css" rel="stylesheet">
         <link href="css/reset.css" rel="stylesheet">
-        <link href="css/style.css" rel="stylesheet"> 
+        <link href="css/style.css" rel="stylesheet">
+        <link href="css/motion.css" rel="stylesheet">
 
         <style>
             @font-face { font-family: 'HanwhaGothicB'; src: url('fonts/04HanwhaGothicB.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; }
@@ -118,10 +119,6 @@
                         <img src="images/esg_icon_arrow_right.png" alt="">
                     </div><!-- esg_icon_arrow_right -->
 
-                    <div class="esg_shadow">
-                        <img src="images/esg_shadow.png" alt="">
-                    </div><!-- esg_shadow -->
-
                     <div class="contents_title_wrap">
                         <div class="contents_title">
                             <p class="contents_title_large">ESG</p>
@@ -130,7 +127,9 @@
                         <p class="contents_article_medium">에너지ㆍ소재 기술 기반 솔루션으로<br/>모두에게 더 나은 미래와 지속가능한 성장에 기여합니다.</p>
                     </div><!-- contents_title _wrap-->
                     <div class="esg_contents">
-                        <div class="esg_box1">
+                        <!-- ESG 캐러셀 : 가운데 원은 크게, 양옆은 작고 흐리게 (js/motion.js) -->
+                        <div class="esg_track">
+                        <div class="esg_box1 esg_circle" tabindex="0">
                             <div class="box_contents">
                                 <div class="box_title">총 에너지 사용량</div>
                                 <div class="box_article_wrap">
@@ -141,10 +140,8 @@
                                     </div><!-- box_article_right -->
                                     </div><!-- box_article_wrap -->
                             </div><!-- box_contents -->
-                        </div><!-- esg_box1 -->
-                            
-                        <div class="esg_box2_wrap">
-                             <div class="esg_box2">
+                        </div>
+                        <div class="esg_box2 esg_circle" tabindex="0">
                                 <div class="box_contents">
                                     <div class="box_title">기부금</div>
                                     <div class="box_article_wrap">
@@ -155,11 +152,8 @@
                                          </div><!-- article_right -->
                                      </div><!-- box_article_wrap -->
                                 </div><!-- box_contents -->
-                              </div><!-- esg_box2 -->
-                              <p class="esg_box2_article">한화솔루션은 글로벌 시장 확장을 위해<br />태양광 생산 Capacity 증설 및 제품효율 개선 관련<br />투자를 통해 경쟁력을 갖춰 왔습니다.</p>
-                         </div><!-- esg_box2_wrap -->
-
-                        <div class="esg_box3">
+                              </div>
+                        <div class="esg_box3 esg_circle" tabindex="0">
                             <div class="box_contents">
                                 
                                 <div class="box_title">전 사업장 획득</div>
@@ -169,8 +163,10 @@
                                         
                                 </div><!-- box_article_wrap -->
                             </div><!-- box_contents -->
-                        </div><!-- esg_box1 -->
-
+                        </div>
+                        </div><!-- esg_track -->
+                        <div class="esg_shadow"><img src="images/esg_shadow.png" alt=""></div>
+                        <p class="esg_box2_article">한화솔루션은 글로벌 시장 확장을 위해<br />태양광 생산 Capacity 증설 및 제품효율 개선 관련<br />투자를 통해 경쟁력을 갖춰 왔습니다.</p>
                     </div><!-- esg_contents -->
                 </div><!-- esg -->
 
@@ -411,6 +407,7 @@
             @media (max-width: 600px) { .pf-badge span { display: none; } .pf-badge { padding-right: 8px; } }
         </style>
         <div class="pf-badge"><a href="../#projects">← Portfolio</a><span>리디자인 콘셉트 작업 · 한화솔루션 공식 사이트가 아닙니다</span></div>
+        <script src="js/motion.js"></script>
         <!-- 1920px 기준 디자인을 화면 폭에 맞춰 축소 (가로 스크롤 방지) -->
         <script>
             (function () {
