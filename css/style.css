@@ -1063,7 +1063,7 @@ html[data-theme="dark"] .gf-tag--live { color: #8FA2FF; background: rgba(79,107,
 }
 
 /* ---------- 마우스 커서 : 반투명 아크릴 3D 화살표 (assets/cursor/) ----------
-   다크 = 우윳빛 흰 아크릴 / 라이트 = 포인트 블루 아크릴. 클릭 가능한 곳은 끝에 빛 링이 붙은 버전
+   다크 = 우윳빛 흰 아크릴 / 라이트 = 포인트 블루 아크릴. 클릭 가능한 곳은 같은 화살표 + 아래 블러 원 (js/cursor.js)
    글자 입력 칸은 기본 텍스트 커서 유지 */
 html[data-theme="light"], html[data-theme="light"] body {
   cursor: url("../assets/cursor/default-light.png") 4 4, auto;
@@ -1071,9 +1071,9 @@ html[data-theme="light"], html[data-theme="light"] body {
   cursor: image-set(url("../assets/cursor/default-light.png") 1x, url("../assets/cursor/default-light@2x.png") 2x) 4 4, auto;
 }
 html[data-theme="light"] a[href], html[data-theme="light"] button:not(:disabled), html[data-theme="light"] [role="button"], html[data-theme="light"] [role="tab"], html[data-theme="light"] label[for], html[data-theme="light"] select, html[data-theme="light"] summary, html[data-theme="light"] [data-go] {
-  cursor: url("../assets/cursor/pointer-light.png") 4 4, pointer;
-  cursor: -webkit-image-set(url("../assets/cursor/pointer-light.png") 1x, url("../assets/cursor/pointer-light@2x.png") 2x) 4 4, pointer;
-  cursor: image-set(url("../assets/cursor/pointer-light.png") 1x, url("../assets/cursor/pointer-light@2x.png") 2x) 4 4, pointer;
+  cursor: url("../assets/cursor/default-light.png") 4 4, pointer;
+  cursor: -webkit-image-set(url("../assets/cursor/default-light.png") 1x, url("../assets/cursor/default-light@2x.png") 2x) 4 4, pointer;
+  cursor: image-set(url("../assets/cursor/default-light.png") 1x, url("../assets/cursor/default-light@2x.png") 2x) 4 4, pointer;
 }
 html[data-theme="dark"], html[data-theme="dark"] body {
   cursor: url("../assets/cursor/default-dark.png") 4 4, auto;
@@ -1081,8 +1081,21 @@ html[data-theme="dark"], html[data-theme="dark"] body {
   cursor: image-set(url("../assets/cursor/default-dark.png") 1x, url("../assets/cursor/default-dark@2x.png") 2x) 4 4, auto;
 }
 html[data-theme="dark"] a[href], html[data-theme="dark"] button:not(:disabled), html[data-theme="dark"] [role="button"], html[data-theme="dark"] [role="tab"], html[data-theme="dark"] label[for], html[data-theme="dark"] select, html[data-theme="dark"] summary, html[data-theme="dark"] [data-go] {
-  cursor: url("../assets/cursor/pointer-dark.png") 4 4, pointer;
-  cursor: -webkit-image-set(url("../assets/cursor/pointer-dark.png") 1x, url("../assets/cursor/pointer-dark@2x.png") 2x) 4 4, pointer;
-  cursor: image-set(url("../assets/cursor/pointer-dark.png") 1x, url("../assets/cursor/pointer-dark@2x.png") 2x) 4 4, pointer;
+  cursor: url("../assets/cursor/default-dark.png") 4 4, pointer;
+  cursor: -webkit-image-set(url("../assets/cursor/default-dark.png") 1x, url("../assets/cursor/default-dark@2x.png") 2x) 4 4, pointer;
+  cursor: image-set(url("../assets/cursor/default-dark.png") 1x, url("../assets/cursor/default-dark@2x.png") 2x) 4 4, pointer;
 }
 html[data-theme] :is(input, textarea, [contenteditable="true"], .chatbar__field) { cursor: text; }
+
+/* 클릭 가능한 곳에 올리면 마우스 아래에 깔리는 큰 블러 원 (js/cursor.js 가 위치를 옮김) */
+.cursor-halo {
+  position: fixed; left: 0; top: 0; z-index: 9998; width: 96px; height: 96px; margin: -48px 0 0 -48px;
+  border-radius: 50%; pointer-events: none; opacity: 0; transform: translate3d(-200px, -200px, 0);
+  background: radial-gradient(circle, var(--halo) 0%, color-mix(in srgb, var(--halo) 60%, transparent) 22%, color-mix(in srgb, var(--halo) 22%, transparent) 45%, transparent 70%);
+  transition: opacity .35s ease, scale .45s var(--ease-out-back);
+  scale: .4; will-change: transform;
+}
+.cursor-halo.is-on { opacity: 1; scale: 1; }
+html[data-theme="light"] .cursor-halo { --halo: rgba(91, 120, 247, .45); }
+html[data-theme="dark"]  .cursor-halo { --halo: rgba(255, 255, 255, .46); }
+@media (hover: none), (pointer: coarse) { .cursor-halo { display: none; } }
