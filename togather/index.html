@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToGather · UX·UI 프로젝트 | 임예빈 포트폴리오</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/appicon.svg" type="image/svg+xml">
+<meta name="claude:search" content="ToGather 교회 웹·앱 프로젝트의 UX·UI 디자인 포트폴리오. 세로로 긴 한 페이지에 리서치, 인사이트, 브랜드, 핵심 모바일 화면을 섹션별로 보여준다. 어두운 남색 바탕에 라벤더 포인트, 폰 목업 중심의 Behance 스타일 케이스 스터디.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&display=swap">
+<style>
+:root{--bg:#1A2439;--bg2:#141C2E;--card:#222F4B;--line:#2B3C61;--ink:#ECEEF3;--sub:#ACB6CC;--mute:#7D8DAF;--label:#9AA9FF;--point:#B7A6FF;--acc:#7C8CF0;--navy:#2E4372;--lt:#D0D6E2;--dark:#1A2439}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg2);color:var(--ink);font:17px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo",sans-serif;overflow-x:clip;word-break:keep-all}
+img{display:block;max-width:100%}
+h1,h2,h3,p{margin:0}
+.sec{position:relative;width:100%;max-width:1440px;margin:0 auto;background:var(--bg);overflow:hidden}
+.in{max-width:1240px;margin:0 auto;padding:0 40px}
+.lb{font-size:22px;font-weight:700;color:var(--label);letter-spacing:-.01em}
+.tt{font-size:40px;line-height:1.3;font-weight:600;letter-spacing:-.03em;color:var(--ink)}
+.ds{font-size:18px;line-height:1.7;color:var(--sub)}
+.pt{color:var(--point)}
+.c{text-align:center}
+.head{display:flex;flex-direction:column;gap:18px}
+.head.c{align-items:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- 01 HERO -->
+<style>
+.hero{min-height:1240px;background:radial-gradient(900px 520px at 50% -80px,#7C8CF0 0%,rgba(124,140,240,.45) 38%,rgba(26,36,57,0) 72%),radial-gradient(520px 420px at 88% 70%,rgba(183,166,255,.22),rgba(26,36,57,0) 70%),radial-gradient(560px 460px at 8% 60%,rgba(154,169,255,.16),rgba(26,36,57,0) 70%),var(--bg)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:280px;background:linear-gradient(180deg,rgba(26,36,57,0) 0%,rgba(26,36,57,.55) 45%,var(--bg) 100%);pointer-events:none;z-index:3}
+.meta{display:flex;justify-content:space-between;padding-top:64px;font-size:19px;color:#E3E7FA;font-weight:500;opacity:.55}
+.hero .tag{margin-top:120px;text-align:center;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.word{display:block;width:1240px;max-width:100%;height:auto;margin:70px auto 0;position:relative;z-index:0}
+.dev{position:relative;z-index:1;height:680px;margin-top:-70px}
+.dev .pc{position:absolute;left:50%;transform:translateX(-58%);top:0;width:900px;filter:drop-shadow(0 40px 60px rgba(8,12,24,.6))}
+.dev .ph{position:absolute;left:50%;transform:translateX(215px);top:150px;width:300px;filter:drop-shadow(-30px 60px 50px rgba(8,12,24,.75));animation:phfloat 5s ease-in-out infinite}
+@keyframes phfloat{0%,100%{translate:0 0}50%{translate:0 -16px}}
+.hero .sym{position:absolute;left:50%;top:268px;transform:translateX(-50%);width:64px;opacity:.0}
+</style>
+<section class="sec hero" id="s01">
+<div class="in">
+<div class="meta"><span>UX·UI Project</span><span>2026.06 – 2026.11</span><span>Figma, Claude</span></div>
+<p class="tag">교회 운영을 <span class="pt">하나로</span>, 성도와 더 <span class="pt">가까이</span></p>
+<img class="word" src="img/main_logo.svg" alt="ToGather 로고: 세 물방울 심볼과 워드마크">
+<div class="dev">
+<img class="pc" src="img/pc2.webp" alt="iMac에 띄운 옥길교회 웹사이트 메인: 교회 건물 사진 위에 '만민에게 전파하라!'와 검색창">
+<img class="ph" src="img/hero_phone3.png" alt="옥길교회 앱 홈 화면: 검색창, 이번주 말씀, 퀵메뉴 4개, LIVE 예배 영상">
+</div>
+</div>
+</section>
+
+<!-- 02 OVERVIEW -->
+<style>
+.ov{padding:150px 0 140px}
+.facts{margin-top:80px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fact{position:relative;background:transparent;border-radius:24px;padding:32px 34px;display:flex;flex-direction:column;gap:10px}
+.fact::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:radial-gradient(60% 80% at 0% 0%,#C9BDFF 0%,rgba(201,189,255,0) 70%),radial-gradient(60% 80% at 100% 100%,#9AA9FF 0%,rgba(154,169,255,0) 70%),linear-gradient(135deg,rgba(183,166,255,.85) 0%,rgba(61,85,136,.35) 45%,rgba(124,140,240,.25) 60%,rgba(154,169,255,.8) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+.fact .k{font-size:15px;font-weight:700;color:var(--label)}
+.fact .v{font-size:20px;font-weight:600;color:var(--ink);line-height:1.45}
+.fact .s{font-size:15px;color:var(--sub);line-height:1.6}
+.fact ul.s{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.fact ul.s li{position:relative;padding-left:18px}
+.fact ul.s li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--label);box-shadow:0 0 6px 1px rgba(154,169,255,.85),0 0 14px 3px rgba(154,169,255,.45)}
+.sep{display:inline-block;width:1px;height:.75em;margin:0 10px;background:currentColor;opacity:.35;vertical-align:middle;position:relative;top:-.08em}
+.probs{margin-top:110px;display:flex;flex-direction:column;gap:22px}
+.probs .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pb{border-radius:24px;padding:36px 34px;background:linear-gradient(160deg,rgba(124,140,240,.10),rgba(34,47,75,.0) 60%)}
+.pb .n{font-size:15px;font-weight:700;color:var(--point)}
+.pb h3{margin-top:14px;font-size:24px;font-weight:600;letter-spacing:-.02em}
+.pb p{margin-top:12px;font-size:16px;color:var(--sub);line-height:1.65}
+.pb b{color:var(--ink);font-weight:600}
+.pb p.cite{margin-top:18px;font-size:12px;line-height:1.5;color:var(--mute);opacity:.75}
+</style>
+<section class="sec ov" id="s02">
+<div class="in">
+<div class="head c">
+<p class="lb">Overview</p>
+<h2 class="tt">흩어진 교회 소식을 한 화면에 모은 교회 웹앱</h2>
+<p class="ds">예배 시간, 행사, 주보 소식이 홈페이지·단체방·게시판에 나뉘어 여러 곳을 오가야 했어요.<br>ToGather는 성도가 교회를 찾고, 정착하고, 활동하는 과정을 한 곳에 모은 교회 운영 서비스예요.</p>
+</div>
+<div class="facts">
+<div class="fact"><p class="k">Project</p><p class="v">중소형 교회를 위한<br>교회 웹·앱 SaaS</p><ul class="s"><li>교회 관계자 4명 심층 인터뷰</li><li>성도 80명 설문 조사</li><li>2026.12 정식 출시</li><li>교회 2곳 도입 계약</li></ul></div>
+<div class="fact"><p class="k">Team</p><p class="v">5명</p><ul class="s"><li>팀장 (PO·프론트엔드 개발자)</li><li>마케터</li><li>기획자</li><li>UI/UX 디자이너</li><li>백엔드 개발자</li></ul></div>
+<div class="fact"><p class="k">Role</p><p class="v">UI/UX Design</p><ul class="s"><li>브랜드 아이덴티티·로고 디자인</li><li>모바일 화면 UI 설계</li><li>PC 웹 화면 UI 설계</li><li>디자인 시스템·컴포넌트 구축</li></ul></div>
+</div>
+<div class="probs">
+<p class="lb">Problem</p>
+<div class="row">
+<div class="pb"><p class="n">Problem 01</p><h3>정보가 흩어져 있어요</h3><p>예배·행사·소그룹 소식이 홈페이지, 단체방, 게시판에 나뉘어 있어요. 개선 요구 1위는 <b>원하는 정보를 빠르게 찾는 접근성</b>이었어요.</p></div>
+<div class="pb"><p class="n">Problem 02</p><h3>홈페이지는 알리기만 해요</h3><p>SNS는 활발히 쓰지만 홈페이지는<br>공식 정보 전달에 머물러<br><b>양방향 소통</b>에 한계가 있어요.</p><p class="cite">출처: 백석대학교 연구진, 「기독교회의 IT 사역에 대한 관점 연구: 목회자를 중심으로」, 2025.10</p></div>
+<div class="pb"><p class="n">Problem 03</p><h3>소식 전달 방식이 아쉬워요</h3><p>담임목사 <b>55%</b>가 소식 전달에<br>개선이 필요하다고 답했고,<br>그중 45%는 매체 다양화를 원했어요.</p><p class="cite">출처: 목회데이터연구소, 「교회 의사소통에 대한 조사」, 2024.10</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 03 SURVEY -->
+<style>
+.sv{padding:40px 0 150px}
+.svm{margin-top:70px;display:flex;justify-content:flex-end;gap:18px;font-size:15px;color:var(--mute)}
+.svm b{color:var(--ink);font-weight:600;margin-left:8px}
+.svm i{width:1px;background:var(--line);font-style:normal}
+.grid2{margin-top:18px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,9fr);gap:20px}
+.grid2b{margin-top:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.qc{background:var(--card);border-radius:28px;padding:42px 44px 46px;display:flex;flex-direction:column}
+.qc.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px}
+.q{font-size:15px;color:var(--sub)}
+.a{margin-top:16px;display:flex;gap:14px;align-items:flex-start;font-size:23px;line-height:1.45;font-weight:600;letter-spacing:-.02em}
+.a .ab{flex:none;width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#3D5588 0%,#2B3C61 55%,#1A2439 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 6px 14px -4px rgba(8,12,24,.5);color:rgba(255,255,255,.7);font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.a em{font-style:normal;color:var(--point)}
+.bars{margin-top:34px;display:flex;flex-direction:column;gap:10px}
+.bar{height:48px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:14px;color:var(--sub);background:#2B3C61;white-space:nowrap}
+.bar.on{background:linear-gradient(90deg,#7C8CF0,#9AA9FF);color:#fff;font-weight:600;font-size:15px;height:56px}
+.bar.mid{background:#3D5588;color:var(--ink)}
+.bar span:last-child{margin-left:12px}
+.donut{margin:40px auto 0;width:230px;height:230px;border-radius:50%;background:conic-gradient(#9AA9FF 0 55%,#2B3C61 55% 100%);display:flex;align-items:center;justify-content:center}
+.donut div{width:150px;height:150px;border-radius:50%;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.donut b{font-size:40px;font-weight:700;color:#fff;line-height:1}
+.donut span{margin-top:6px;font-size:14px;color:var(--sub)}
+.leg{margin-top:28px;display:flex;flex-direction:column;gap:8px;font-size:15px;color:var(--sub)}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}
+.leg i.sep{width:1px;height:.75em;border-radius:0;margin:0 10px}
+.qc.age{margin-top:20px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,9fr);gap:44px;align-items:center}
+.age .bars{margin-top:0}
+.age .trk{background:#2B3C61;border-radius:12px}
+.age .s{margin-top:8px;font-size:15px;color:var(--sub)}
+.age .big{font-size:46px;font-weight:700;color:#fff;line-height:1.1;letter-spacing:-.02em}
+.age .big small{font-size:20px;color:var(--sub);font-weight:500;margin-left:6px}
+.age p.s{margin-top:8px;font-size:15px;color:var(--sub)}
+.note{margin-top:22px;font-size:14px;color:var(--mute)}
+</style>
+<section class="sec sv" id="s03">
+<div class="in">
+<div class="head">
+<p class="lb">Survey</p>
+<h2 class="tt">교회 소식의 진짜 경쟁 상대,<br>다른 교회 앱이 아닌 카카오톡 단체방</h2>
+<p class="ds">성도가 교회 정보를 어디서, 어떻게 확인하는지 알기 위해<br>교회 웹·앱 사용 경험과 정보 확인 경로, 필요한 기능을 중심으로 설문했어요.</p>
+</div>
+<div class="svm"><span>설문 기간<b>2025.12.22 – 2026.01.18</b></span><i></i><span>응답자<b>80명</b></span></div>
+<div class="grid2">
+<div class="qc">
+<p class="q">Q. 교회 웹·앱을 써 본 적 있나요?</p>
+<p class="a"><span class="ab">A</span><span><em>55%</em>만 교회 웹·앱을<br>써 본 적 있어요</span></p>
+<div class="donut"><div><b>55%</b><span>사용 경험</span></div></div>
+<div class="leg"><span><i style="background:#9AA9FF"></i>있다 44명</span><span><i style="background:#2B3C61"></i>없다 36명<i class="sep" aria-hidden="true"></i>이유 1위 “다른 매체로 정보를 얻음”</span></div>
+</div>
+<div class="qc two">
+<div>
+<p class="q">Q. 교회 정보를 주로 어디에서 확인하나요? (79명)</p>
+<p class="a"><span class="ab">A</span><span><em>47%</em>가 카카오톡<br>단체방에서 확인해요</span></p>
+<div class="bars">
+<div class="bar on" style="width:100%"><span>카카오톡·단체방</span><span>47%</span></div>
+<div class="bar mid" style="width:52%"><span>교회 웹사이트</span><span>18%</span></div>
+<div class="bar" style="width:42%"><span>주변 지인</span><span>11%</span></div>
+<div class="bar" style="width:38%"><span>유튜브</span><span>9%</span></div>
+<div class="bar" style="width:38%;opacity:.45"><span>기타</span><span>9%</span></div>
+</div>
+</div>
+<div>
+<p class="q">Q. 가장 개선이 필요한 점은? (80명, 중복)</p>
+<p class="a"><span class="ab">A</span><span><em>41%</em>가 빠른 접근성과<br>모바일 편의성을 꼽았어요</span></p>
+<div class="bars">
+<div class="bar on" style="width:100%"><span>빠르게 찾는 접근성</span><span>41%</span></div>
+<div class="bar on" style="width:100%"><span>모바일 사용 편의성</span><span>41%</span></div>
+<div class="bar mid" style="width:74%"><span>공동체 참여 유도</span><span>29%</span></div>
+<div class="bar" style="width:56%"><span>빠른 업데이트</span><span>20%</span></div>
+<div class="bar" style="width:44%;opacity:.45"><span>없음</span><span>13%</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid2b">
+<div class="qc">
+<p class="q">Q. 필요하다고 느끼는 기능은? (80명, 중복)</p>
+<p class="a"><span class="ab">A</span><span><em>50%</em>가 스마트 주보를<br>가장 먼저 꼽았어요</span></p>
+<div class="bars">
+<div class="bar on" style="width:100%"><span>스마트 주보 (모바일 텍스트 주보)</span><span>50%</span></div>
+<div class="bar mid" style="width:66%"><span>캘린더로 교회 행사 확인</span><span>31%</span></div>
+<div class="bar" style="width:60%"><span>맞춤형 설교·찬양 플레이리스트</span><span>28%</span></div>
+<div class="bar" style="width:54%"><span>온라인 소통 창구</span><span>24%</span></div>
+<div class="bar" style="width:48%"><span>성경 타자·필사 기록</span><span>20%</span></div>
+</div>
+</div>
+<div class="qc">
+<p class="q">Q. 자주 쓰는 기능은? (사용 경험자 44명, 최대 3개)</p>
+<p class="a"><span class="ab">A</span><span><em>52%</em>가 온라인 주보를<br>가장 자주 봐요</span></p>
+<div class="bars">
+<div class="bar on" style="width:100%"><span>온라인 주보 보기</span><span>52%</span></div>
+<div class="bar mid" style="width:92%"><span>행사·갤러리</span><span>48%</span></div>
+<div class="bar" style="width:76%"><span>예배 다시보기</span><span>39%</span></div>
+<div class="bar" style="width:62%"><span>공지사항</span><span>32%</span></div>
+<div class="bar" style="width:58%"><span>성경 타자</span><span>30%</span></div>
+</div>
+</div>
+</div>
+<div class="qc age">
+<div><p class="q">Q. 연령에 따라 사용 경험이 다른가요?</p><p class="a"><span class="ab">A</span><span>한 화면이 <em>두 세대</em>를<br>모두 받아야 해요</span></p></div>
+<div class="bars">
+<div><div class="trk"><div class="bar on" style="width:94%"><span>10대<i class="sep" aria-hidden="true"></i>써 본 적 없음</span><span>16 / 17명</span></div></div><p class="s">10대는 거의 교회 웹·앱을 써 본 적이 없어요</p></div>
+<div><div class="trk"><div class="bar on" style="width:84%"><span>50대 이상<i class="sep" aria-hidden="true"></i>써 본 적 있음</span><span>16 / 19명</span></div></div><p class="s">50대 이상은 대부분 써 본 적이 있어요</p></div>
+</div>
+</div>
+<p class="note">출처: 교회 웹사이트·앱 서비스 사용자 조사</p>
+</div>
+</section>
+
+<!-- 04 INSIGHT + HYPOTHESIS -->
+<style>
+.ins{padding:30px 0 0}
+.stem{width:2px;height:110px;margin:0 auto;background:linear-gradient(180deg,rgba(124,140,240,0),#7C8CF0)}
+.dot{width:16px;height:16px;margin:-2px auto 0;border-radius:50%;background:#7C8CF0;box-shadow:0 0 24px 2px #7C8CF0}
+.ibox{margin:56px auto 0;max-width:1160px;border-radius:32px;border:1.5px solid transparent;background:radial-gradient(560px 200px at 50% 0,rgba(124,140,240,.35),rgba(34,47,75,0) 75%) padding-box,linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(125deg,#B7A6FF 0%,#7C8CF0 30%,rgba(124,140,240,.12) 55%,rgba(154,169,255,.35) 80%,#9AA9FF 100%) border-box;padding:76px 40px 80px;text-align:center}
+.ibox .lb{color:var(--ink);font-size:20px}
+.ibox p.big{margin-top:24px;font-size:30px;line-height:1.55;font-weight:500;letter-spacing:-.02em}
+.hyp{margin-top:150px;padding:120px 0 130px;background:radial-gradient(640px 460px at 10% 18%,rgba(124,140,240,.62),rgba(124,140,240,0) 70%),radial-gradient(560px 440px at 90% 12%,rgba(183,166,255,.48),rgba(183,166,255,0) 70%),radial-gradient(720px 480px at 78% 100%,rgba(154,169,255,.42),rgba(154,169,255,0) 70%),radial-gradient(620px 500px at 22% 105%,rgba(34,47,75,.95),rgba(34,47,75,0) 70%),radial-gradient(500px 360px at 52% 50%,rgba(100,119,160,.35),rgba(100,119,160,0) 70%),linear-gradient(120deg,#2E4372,#384D7C)}
+.hyp .lb{color:var(--ink)}
+.hyp p.st{margin-top:26px;font-size:34px;line-height:1.6;font-weight:500;letter-spacing:-.02em}
+.hyp p.st em{font-style:normal;color:var(--point);font-weight:700}
+.hyp p.fn{margin-top:30px;font-size:15px;color:#C5CCE6}
+</style>
+<section class="sec ins" id="s04">
+<div class="stem"></div><div class="dot"></div>
+<div class="in">
+<div class="ibox">
+<p class="lb">Insight</p>
+<p class="big">성도는 이미 휴대폰으로 교회 소식을 보고 있었지만,<br>그 자리는 교회 앱이 아니라 카톡방이었어요.</p>
+</div>
+</div>
+<div class="hyp">
+<div class="in">
+<p class="lb">Hypothesis</p>
+<p class="st">교회 소식을 찾아 헤매는 성도에게<br><em>이번 주 말씀·주보·교적</em>을 휴대폰 한 화면에 모아준다면<br>카톡방 대신 <em>교회 앱을 먼저 열게</em> 되지 않을까?</p>
+<p class="fn">설문 결과를 바탕으로 서비스 가설을 세우고, 운영자 인터뷰로 검증했어요.</p>
+</div>
+</div>
+</section>
+
+<!-- 05 INTERVIEW -->
+<style>
+.iv{padding:170px 0 160px}
+.ivg{margin-top:90px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.col{display:flex;flex-direction:column;align-items:stretch}
+.shell{background:var(--card);border-radius:28px;padding:6px 26px;display:flex;flex-direction:column;gap:0;flex:1;box-shadow:0 30px 90px rgba(8,12,24,.55),0 10px 30px rgba(8,12,24,.25)}
+.hc{background:none;border-radius:0;padding:30px 0 32px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.chip{display:inline-block;padding:6px 12px;border-radius:8px;background:#7C8CF0;color:#fff;font-size:13px;font-weight:600}
+.chip.g{background:#2B3C61;color:var(--ink)}
+.hc p{font-size:16px;color:var(--sub);line-height:1.65}
+.hc .vl{width:1px;height:26px;background:#3D5588}
+.hc b{font-size:17px;color:var(--ink);font-weight:700;line-height:1.55}
+.hc b em{font-style:normal;color:var(--point)}
+.hc.rx{flex:1;justify-content:flex-start;border-top:1px solid var(--line)}
+.hc.rx p{color:var(--ink)}
+.arr{height:80px;display:flex;justify-content:center}
+.arr div{width:0;border-left:2px dotted #7C8CF0;height:60px;position:relative}
+.arr div::after{content:"";position:absolute;left:-7px;bottom:-8px;border:6px solid transparent;border-top:9px solid #7C8CF0}
+.res{border-radius:20px;padding:0 22px;background:linear-gradient(120deg,#7C8CF0,#3D5588);text-align:center;font-size:16px;font-weight:600;line-height:1.55;color:#fff;height:104px;display:flex;align-items:center;justify-content:center}
+</style>
+<section class="sec iv" id="s05">
+<div class="in">
+<div class="head c">
+<p class="lb">In-depth Interview</p>
+<h2 class="tt">숫자 뒤에 숨은 진짜 이유, 운영자의 목소리</h2>
+<p class="ds">목회 관점의 목사님 1명, 운영·보안 관점의 재정부 집사님 1명을 인터뷰했어요.<br>3가지 가설은 인터뷰를 거쳐 MVP의 우선순위로 바뀌었어요.</p>
+</div>
+<div class="ivg">
+<div class="col">
+<div class="shell">
+<div class="hc"><span class="chip">서비스 가설 1</span><p>흩어진 정보를<br>홈 한 화면에 모으면,</p><span class="vl"></span><b>성도는 <em>원하는 정보를<br>바로 찾게</em> 될 것이다.</b></div>
+<div class="hc rx"><span class="chip g">인터뷰 반응</span><p>홈페이지에서 매주 직접 하는 일은<br>주보 업로드뿐이라고 했어요.</p></div>
+</div>
+<div class="arr"><div></div></div>
+<div class="res">매주 바뀌는 주보를<br>서비스의 중심에</div>
+</div>
+<div class="col">
+<div class="shell">
+<div class="hc"><span class="chip">서비스 가설 2</span><p>교적과 기도 제목을<br>앱에서 함께 보면,</p><span class="vl"></span><b>목회자와 성도가<br><em>더 가까워질</em> 것이다.</b></div>
+<div class="hc rx"><span class="chip g">인터뷰 반응</span><p>심방 기록은 정보가 드러나는 것을 꺼렸어요.<br>앱 리뷰에서도 인증만 하면 교인 정보가<br>보인다는 걱정이 있었어요.</p></div>
+</div>
+<div class="arr"><div></div></div>
+<div class="res">누가 보는지 화면에<br>드러나는 구조가 먼저</div>
+</div>
+<div class="col">
+<div class="shell">
+<div class="hc"><span class="chip">서비스 가설 3</span><p>푸시 알림과 통계로<br>참여를 이끌면,</p><span class="vl"></span><b>운영자는 <em>교회 활동을<br>더 쉽게 관리</em>할 것이다.</b></div>
+<div class="hc rx"><span class="chip g">인터뷰 반응</span><p>푸시는 공해가 될까 걱정해 경조사 알림만<br>원했고, 통계는 유료라면 쓰지 않겠다고<br>했어요.</p></div>
+</div>
+<div class="arr"><div></div></div>
+<div class="res">알림·통계는 다음 버전으로,<br>매주 쓰는 기능부터</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 06 PIVOT + SOLUTION -->
+<style>
+.pv{padding:40px 0 170px}
+.pvg{margin-top:80px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1120px;margin-left:auto;margin-right:auto}
+.pc2,.pc2.old{position:relative;background:var(--card);border-radius:28px;padding:40px 44px 44px}
+.pc2 .chip{background:#2B3C61;color:var(--sub);font-size:15px;padding:8px 14px}
+.pc2 p{margin-top:22px;font-size:18px;line-height:1.75;color:var(--ink)}
+.pc2.old p{color:#55648A}
+.stamp{position:absolute;left:210px;top:70px;transform:rotate(-8deg);background:#7C8CF0;color:#fff;font-size:17px;font-weight:700;padding:10px 18px;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.pc2 em{font-style:normal;color:var(--point);font-weight:600}
+.sol{margin-top:190px}
+.orbit{margin:76px auto 0;width:1150px;max-width:100%;border:1px solid var(--line);border-radius:999px;padding:22px 32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.circ{aspect-ratio:1;border-radius:50%;background:rgba(60,82,130,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:30px;margin:0 -16px;box-shadow:none}
+.circ svg{width:34px;height:34px;margin-bottom:10px}
+.circ p{font-size:16px;color:var(--ink);line-height:1.6}
+.circ b{font-size:17px;color:var(--point);font-weight:600}
+</style>
+<section class="sec pv" id="s06">
+<div class="in">
+<div class="head c">
+<p class="lb">Pivot</p>
+<h2 class="tt">관리자 직접 편집, 교회 규모에 따른 도입의 조건</h2>
+</div>
+<div class="pvg">
+<div class="pc2 old"><span class="chip">처음 들은 답</span><p>중형 교회 목사님은 관리자가 홈페이지를 직접 고치는 기능을 후순위로 보셨어요. 홈페이지 제작자와 연락하는 담당 목사님이 따로 있었기 때문이에요.</p></div>
+<div class="pc2"><span class="chip">계약 교회에서 본 것</span><p>계약한 소규모 교회에는 그 일을 맡을 사람조차 없었어요. 개발팀이 없으면 홈페이지를 못 고칠까 걱정했고, 그래서 <em>관리자가 직접 편집할 수 있는 범위를 넓혀</em> 기능에 넣었어요.</p></div>
+</div>
+<div class="sol">
+<div class="head c">
+<p class="lb">Solution</p>
+<h2 class="tt">교회와 성도를 잇는 ToGather의 3가지 해답</h2>
+</div>
+<div class="orbit">
+<div class="circ"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><defs><linearGradient id="g1" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#C9BDFF"/><stop offset="1" stop-color="#7C8CF0"/></linearGradient></defs><g stroke="url(#g1)" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5h7.5l6.5 6.5V24a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z"/><path d="M17.5 5v4.5a2 2 0 0 0 2 2H24"/><path d="M11.5 17h8M11.5 21.5h5"/></g></svg><p>주보·소식·행사·말씀까지<br>한 화면에서 편하게 보는</p><b>All-in-One 교회 소식</b></div>
+<div class="circ"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><defs><linearGradient id="g2" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#C9BDFF"/><stop offset="1" stop-color="#7C8CF0"/></linearGradient></defs><g stroke="url(#g2)" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="11" r="5"/><path d="M6.5 27c1.2-4.6 5-7 9.5-7s8.3 2.4 9.5 7"/></g></svg><p>기도·상담을 남기면<br>목사님이 직접 답하는</p><b>양방향 소통 공간</b></div>
+<div class="circ"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><defs><linearGradient id="g3" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#C9BDFF"/><stop offset="1" stop-color="#7C8CF0"/></linearGradient></defs><g stroke="url(#g3)" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><path d="M20.3 6.7a2.8 2.8 0 0 1 4 0l1 1a2.8 2.8 0 0 1 0 4L13 24l-6 1.5 1.5-6z"/><path d="M18.3 8.7l5 5"/></g></svg><p>개발팀이 없어도<br>관리자가 직접 고치는</p><b>교회가 운영하는 홈페이지</b></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 07 PROJECT GOAL -->
+<style>
+.gl{background:var(--bg);padding-top:60px}
+.gl .arc{position:relative;border-radius:50% 50% 0 0/120px 120px 0 0;background:linear-gradient(180deg,#7C8CF0 0%,#8C9BF6 45%,#9AA9FF 100%);padding:110px 0 0;min-height:1120px;overflow:hidden}
+.gl .lb{color:#E8EBFF}
+.gl p.g{margin-top:22px;font-size:19px;line-height:1.75;color:#fff;font-weight:500}
+.gw{position:absolute;left:50%;top:0;width:1180px;max-width:none;transform:translateX(-50%);height:auto;z-index:0}
+.gp{position:relative;height:900px;margin-top:100px}
+.gp img.ph{position:absolute;z-index:1;filter:drop-shadow(0 70px 50px rgba(30,40,90,.5)) drop-shadow(0 20px 20px rgba(30,40,90,.2));animation:phfloat 5s ease-in-out infinite}
+.gp .p1{left:50%;transform:translateX(-403px);top:110px;width:300px}
+.gp .p2{left:50%;transform:translateX(40px);top:175px;width:300px;animation-delay:-2.5s}
+.glass{position:absolute;z-index:2;height:100px;display:flex;align-items:center;white-space:nowrap;font-size:32px;font-weight:600;color:#7C8CF0;letter-spacing:-.02em;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.glass.l{left:calc(50% - 588px);top:475px;padding:0 38px;background:rgba(232,235,255,.72);border:1px solid rgba(255,255,255,.9);box-shadow:0 12px 30px rgba(40,52,110,.18)}
+.glass.r{left:calc(50% + 270px);top:380px;width:282px;padding-left:38px;background:linear-gradient(90deg,rgba(255,255,255,.75),rgba(255,255,255,.5));border:1px solid rgba(255,255,255,.8)}
+</style>
+<section class="sec gl" id="s07">
+<div class="arc">
+<div class="in head c">
+<p class="lb">Project Goal</p>
+<p class="g">ToGather는 성도가 이번 주 교회 소식을 휴대폰 한 화면에서 확인하고,<br>교회는 개발팀 없이도 직접 운영할 수 있는 교회 플랫폼을 만들어요.</p>
+</div>
+<div class="gp">
+<img class="gw" src="img/goal_logo.svg" alt="" aria-hidden="true">
+<img class="ph p1" src="img/splash1.webp" alt="옥길교회 로고가 가운데 있는 앱 시작 화면">
+<img class="ph p2" src="img/home.webp" alt="옥길교회 앱 홈 화면">
+<p class="glass l">흩어진 교회 소식을</p>
+<p class="glass r">한 곳에 모으다</p>
+</div>
+</div>
+</section>
+
+<!-- 08 BRAND CONCEPT -->
+<style>
+.br{background:var(--bg)}
+.brt{padding:120px 0 110px;background:radial-gradient(700px 300px at 50% 10%,#ECEEF3,rgba(208,214,226,0) 75%),linear-gradient(180deg,#D0D6E2,#B9C2F2 55%,#9AA9FF)}
+.brt .lb{color:#3D5588}
+.brt .tt{color:var(--dark)}
+.brt .ds{color:#3D5588}
+.names{margin-top:70px;display:flex;justify-content:center;align-items:flex-start;gap:40px}
+.nmi{display:flex;flex-direction:column;align-items:center;gap:22px}
+.nmi .ko{font-size:16px;color:#384D7C;font-weight:600;line-height:1.4}
+.names p{font-size:54px;font-weight:700;letter-spacing:-.04em;color:var(--dark);line-height:1}
+.names p span{color:#6477A0}
+.names i{font-style:normal;font-size:26px;color:#6477A0;line-height:54px}
+.nm{margin-top:22px;display:flex;justify-content:center;gap:150px;font-size:16px;color:#384D7C;font-weight:600}
+.eq{padding:96px 0;background:#141C2E}
+.eqr{display:flex;align-items:center;justify-content:center;gap:42px}
+.eqr .it{display:flex;flex-direction:column;align-items:center;gap:18px;width:170px}
+.eqr .it .ic{height:130px;display:flex;align-items:center;justify-content:center}
+.eqr .it .ic img{max-height:120px;width:auto}
+.eqr .it p{font-size:15px;color:var(--sub);text-align:center;line-height:1.4}
+.eqr .it b{display:block;font-size:20px;color:var(--ink);font-weight:700}
+.eqr .op{font-size:44px;color:#3D5588;font-weight:300}
+.eqr .fin img{width:190px}
+.mean{margin:70px auto 0;max-width:820px;text-align:center;font-size:18px;line-height:1.9;color:var(--sub)}
+.mean b{color:var(--ink);font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.split .w{background:#ECEEF3;display:flex;align-items:center;justify-content:center;gap:34px;padding:110px 40px}
+.split .w img.ic{width:130px;border-radius:30px;box-shadow:0 14px 30px rgba(26,36,57,.18)}
+.split .w img.wm{width:330px}
+.split .d{background:#222F4B;display:flex;align-items:center;justify-content:center;gap:24px;padding:60px 40px;position:relative}
+.split .d img{width:170px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.4))}
+.split .d p{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:14px;color:var(--sub)}
+</style>
+<section class="sec br" id="s08">
+<div class="brt">
+<div class="in head c">
+<p class="lb">Brand Concept</p>
+<h2 class="tt">함께 모여, 하나님 아버지께로</h2>
+<p class="ds">ToGather는 To Gather(모여서), To Father(아버지께로), Together(함께)를 하나로 담은 이름이에요.<br>흩어진 성도와 교회 소식을 한 곳에 모으는 서비스의 역할을 그대로 말해요.</p>
+</div>
+<div class="names"><div class="nmi"><p>To <span>Gather</span></p><span class="ko">모여서</span></div><i>+</i><div class="nmi"><p>To <span>Father</span></p><span class="ko">아버지께로</span></div><i>+</i><div class="nmi"><p><span>Together</span></p><span class="ko">함께</span></div></div>
+</div>
+<div class="eq">
+<div class="eqr">
+<div class="it"><div class="ic"><img src="img/drop2.svg" alt="연한 하늘색 물방울"></div><p>성부<b>하나님</b></p></div>
+<span class="op">+</span>
+<div class="it"><div class="ic"><img src="img/drop3.svg" alt="라벤더색 물방울"></div><p>성자<b>성도<i class="sep" aria-hidden="true"></i>교회</b></p></div>
+<span class="op">+</span>
+<div class="it"><div class="ic"><img src="img/drop1.svg" alt="짙은 남색 물방울"></div><p>성령<b>투게더</b></p></div>
+<span class="op">=</span>
+<div class="it fin"><img src="img/symbol.svg" alt="세 물방울이 한 중심에서 이어진 ToGather 심볼"></div>
+</div>
+<p class="mean">세 물방울은 <b>성부·성자·성령의 삼위일체</b>이자 하나님, 성도·교회, 투게더를 뜻합니다.<br>하나의 중심으로 이어진 형태에 <b>하나 되는 공동체</b>를, 부드러운 곡선과 색에 <b>따뜻한 연결</b>을 담았습니다.</p>
+</div>
+<div class="split">
+<div class="w"><img class="ic" src="img/appicon.svg" alt="흰 바탕 둥근 사각형 안의 ToGather 심볼 앱 아이콘"><img class="wm" src="img/wordmark.svg" alt="ToGather 워드마크"></div>
+<div class="d"><img src="img/splash1.webp" alt="옥길교회 로고의 앱 시작 화면"><img src="img/splash2.webp" alt="새빛세광교회 로고의 앱 시작 화면"><p>교회마다 로고와 이름만 바뀌어요.</p></div>
+</div>
+</section>
+
+<!-- 09 SERVICE FLOW -->
+<style>
+.fl{padding:150px 0 160px;background:radial-gradient(800px 500px at 100% 0,rgba(124,140,240,.25),rgba(26,36,57,0) 70%),var(--bg)}
+.steps{margin-top:96px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative}
+.steps::before{content:"";position:absolute;left:12.5%;right:12.5%;top:53px;border-top:1.5px dotted rgba(125,141,175,.45)}
+.stp{display:flex;flex-direction:column;align-items:center;gap:20px}
+.stp .sl{font-size:16px;font-weight:700;color:var(--mute)}
+.stp .sd{width:16px;height:16px;border-radius:50%;background:#8C9BF6;box-shadow:0 0 14px 3px rgba(124,140,240,.75),0 0 30px 6px rgba(124,140,240,.3);position:relative;z-index:1}
+.stp .sc{margin-top:16px;width:100%;flex:1;background:var(--card);border-radius:24px;padding:40px 24px 44px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.stp .sc svg{width:46px;height:46px}
+.stp .sc b{font-size:20px;font-weight:600}
+.stp .sc p{font-size:15px;color:var(--sub);line-height:1.6}
+</style>
+<section class="sec fl" id="s09">
+<div class="in">
+<div class="head c">
+<p class="lb">Service Flow</p>
+<h2 class="tt">말씀 한 줄에서 기도 상담까지, ToGather의 여정</h2>
+<p class="ds">앱을 열면 이번 주 말씀을 먼저 만나고, 주보로 교회 소식을 확인한 뒤,<br>내 교적과 기도 제목까지 한 흐름 안에서 이어지도록 설계했어요.</p>
+</div>
+<div class="steps">
+<div class="stp"><span class="sl">STEP 01</span><span class="sd"></span><div class="sc"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><defs><linearGradient id="s1" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#C9BDFF"/><stop offset="1" stop-color="#7C8CF0"/></linearGradient></defs><g stroke="url(#s1)" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 14.4c0-.6.3-1.2.8-1.6l8.9-7.1c.8-.6 1.8-.6 2.6 0l8.9 7.1c.5.4.8 1 .8 1.6V25.5c0 1.1-.9 2-2 2H7c-1.1 0-2-.9-2-2z"/><path d="M11 22.5h10"/></g></svg><b>홈</b><p>앱을 열면 가장 먼저<br>이번 주 말씀 확인</p></div></div>
+<div class="stp"><span class="sl">STEP 02</span><span class="sd"></span><div class="sc"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><defs><linearGradient id="s2" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#C9BDFF"/><stop offset="1" stop-color="#7C8CF0"/></linearGradient></defs><g stroke="url(#s2)" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 5.5H9.5c-1.7 0-3 1.3-3 3v15c0 1.7 1.3 3 3 3h6"/><path d="M16 5.5l6.5 6.5v3"/><path d="M16 5.5V10c0 1.1.9 2 2 2h4.5"/><path d="M23 18.5l.8 2c.2.5.6.9 1.1 1.1l2 .8-2 .8c-.5.2-.9.6-1.1 1.1l-.8 2-.8-2c-.2-.5-.6-.9-1.1-1.1l-2-.8 2-.8c.5-.2.9-.6 1.1-1.1z"/></g></svg><b>스마트 주보</b><p>예배 순서와 광고를<br>휴대폰 폭에서 바로</p></div></div>
+<div class="stp"><span class="sl">STEP 03</span><span class="sd"></span><div class="sc"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><defs><linearGradient id="s3" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#C9BDFF"/><stop offset="1" stop-color="#7C8CF0"/></linearGradient></defs><g stroke="url(#s3)" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="6.5" y="8" width="19" height="18" rx="5"/><rect x="11.5" y="5.5" width="9" height="5" rx="2.5" fill="#222F4B"/><path d="M11.3 15.2h.01M11.3 20h.01" stroke-width="2.6"/><path d="M14.5 15.2h6.5M14.5 20h5"/></g></svg><b>교적부</b><p>내 정보와 일정을<br>마이페이지에서 확인</p></div></div>
+<div class="stp"><span class="sl">STEP 04</span><span class="sd"></span><div class="sc"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><defs><linearGradient id="s4" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#C9BDFF"/><stop offset="1" stop-color="#7C8CF0"/></linearGradient></defs><g stroke="url(#s4)" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M13 8.5c0-1.7 1.3-3 3-3h9c1.7 0 3 1.3 3 3v5.5c0 1.7-1.3 3-3 3h-.5v2.6l-3-2.6"/><path d="M7 12h11c1.7 0 3 1.3 3 3v6c0 1.7-1.3 3-3 3h-6l-4.5 3.2V24H7c-1.7 0-3-1.3-3-3v-6c0-1.7 1.3-3 3-3z"/><path d="M12.5 16.2c-.8-1.2-3-1-3 .7 0 1.6 3 3.3 3 3.3s3-1.7 3-3.3c0-1.7-2.2-1.9-3-.7z"/></g></svg><b>기도·상담</b><p>기도 제목을 남기고<br>목사님 답글 받기</p></div></div>
+</div>
+</div>
+</section>
+
+<!-- 10 IA -->
+<style>
+.ia{padding:40px 0 170px}
+.iag{margin-top:80px;display:grid;grid-template-columns:340px minmax(0,1fr);gap:70px;align-items:center}
+.iag img{width:340px;filter:drop-shadow(0 30px 50px rgba(0,0,0,.45))}
+.tree{display:flex;flex-direction:column;gap:24px}
+.troot{font-size:17px;font-weight:700;color:var(--label)}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.tab{border:1px solid transparent;border-radius:18px;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(180deg,#4A5E95 0%,rgba(61,85,136,.35) 55%,rgba(61,85,136,0) 100%) border-box;padding:24px 10px;text-align:center;font-size:18px;font-weight:600}
+.tsub{font-size:17px;font-weight:700;color:var(--label);margin-top:28px}
+.grp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.grp div{background:linear-gradient(180deg,var(--card) 0%,rgba(34,47,75,.55) 60%,rgba(34,47,75,0) 100%);border-radius:18px;padding:26px 20px 34px}
+.grp b{display:block;font-size:19px;font-weight:700;margin-bottom:14px}
+.grp p{font-size:15px;color:var(--sub);line-height:1.9}
+</style>
+<section class="sec ia" id="s10">
+<div class="in">
+<div class="head">
+<p class="lb">Information Architecture</p>
+<h2 class="tt">매주 쓰는 5가지는 하단 탭에,<br>나머지 교회 정보는 메뉴 5개 묶음에</h2>
+</div>
+<div class="iag">
+<img src="img/menu2.webp" alt="햄버거 메뉴를 연 화면: 프로필, 교회소개·주일학교·전도·선교 메뉴 그룹, 로그아웃 버튼">
+<div class="tree">
+<p class="troot">하단 탭<i class="sep" aria-hidden="true"></i>매주 쓰는 기능</p>
+<div class="tabs"><p class="tab">홈</p><p class="tab">예배</p><p class="tab">성경</p><p class="tab">캘린더</p><p class="tab">마이페이지</p></div>
+<p class="tsub">햄버거 메뉴<i class="sep" aria-hidden="true"></i>웹 GNB와 같은 5개 묶음</p>
+<div class="grp">
+<div><b>교회소개</b><p>예배시간<br>섬기는 사람들<br>안내</p></div>
+<div><b>주일학교</b><p>유치부<br>초등부<br>중고등부<br>대학청년부</p></div>
+<div><b>전도·선교</b><p>전도회 소개<br>국내외 선교<br>선교지 소식</p></div>
+<div><b>양육·훈련</b><p>구역 모임<br>오늘의 묵상<br>제자 훈련<br>성경 읽기/쓰기</p></div>
+<div><b>교회 소식</b><p>공지사항<br>교회행사<br>갤러리</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 11 HOME -->
+<style>
+.hm{padding:0 0 170px}
+.lcard{position:relative;margin:0 40px;max-width:1240px;margin-left:auto;margin-right:auto;border-radius:56px;background:radial-gradient(55% 45% at 12% 8%,rgba(183,166,255,.28),rgba(183,166,255,0) 70%),radial-gradient(50% 40% at 92% 30%,rgba(154,169,255,.26),rgba(154,169,255,0) 70%),radial-gradient(60% 45% at 25% 85%,rgba(201,189,255,.3),rgba(201,189,255,0) 70%),radial-gradient(50% 40% at 85% 95%,rgba(183,166,255,.22),rgba(183,166,255,0) 70%),#ECEEF3;color:var(--dark);padding:96px 88px 0;overflow:hidden}
+.lcard .lb{color:#6477A0}
+.lcard .tt{color:var(--dark)}
+.lcard .ds{color:#6477A0}
+.stage{position:relative;height:820px;margin-top:84px}
+.stage .ph{position:absolute;left:345px;top:0;width:375px;filter:drop-shadow(0 30px 50px rgba(26,36,57,.22))}
+.co{position:absolute;display:flex;align-items:flex-start;gap:0}
+.co .ln{height:1px;background:#7C8CF0;margin-top:17px;position:relative}
+.co .ln::before{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:#7C8CF0;box-shadow:0 0 0 5px rgba(124,140,240,.25)}
+.co .tx{padding-left:22px;width:560px}
+.co.l .tx{padding-left:0;width:auto;white-space:nowrap}
+.co.l .ln{position:absolute;top:0}
+.co.l .ln::before{left:auto;right:-5px}
+.co .tx b{display:block;font-size:24px;font-weight:700;color:#3D5588;letter-spacing:-.02em}
+.co .tx p{margin-top:8px;font-size:16px;color:#384D7C;line-height:1.65}
+.dark .co .tx b{color:var(--point)}
+.dark .co .tx p{color:var(--sub)}
+.dark .co .ln{background:#9AA9FF}
+</style>
+<section class="sec hm" id="s11">
+<div class="lcard">
+<div class="head">
+<p class="lb">Home</p>
+<h2 class="tt">이번 주 말씀부터 예배 영상까지, 첫 화면 하나로</h2>
+<p class="ds">메뉴 구조를 몰라도 필요한 것을 찾을 수 있도록, 성도가 매주 찾는 정보를 홈 첫 화면에 모았어요.</p>
+</div>
+<div class="stage">
+<img class="ph" src="img/home.webp" alt="옥길교회 앱 홈 화면: 검색창, 이번주 말씀 카드, 퀵메뉴 4개, LIVE 배지가 붙은 예배 영상, 떠 있는 하단 탭바">
+<div class="co" style="left:650px;top:136px"><span class="ln" style="width:143px"></span><div class="tx"><b>검색창을 맨 위에</b><p>메뉴를 몰라도 원하는 기능을 바로 찾아요.</p></div></div>
+<div class="co l" style="left:64px;top:222px"><div class="tx"><b>이번주 말씀 카드</b><p>매주 바뀌는 말씀이 앱을 열 이유가 돼요.</p></div><span class="ln" style="left:207px;width:112px"></span></div>
+<div class="co" style="left:654px;top:380px"><span class="ln" style="width:139px"></span><div class="tx"><b>퀵메뉴 4가지</b><p>교회소개<i class="sep" aria-hidden="true"></i>행사·소식<i class="sep" aria-hidden="true"></i>스마트 주보<i class="sep" aria-hidden="true"></i>교적부</p></div></div>
+<div class="co l" style="left:-8px;top:500px"><div class="tx"><b>LIVE 예배 영상</b><p>실시간 예배는 빨간 LIVE 배지로 바로 구분돼요.</p></div><span class="ln" style="left:261px;width:125px"></span></div>
+<div class="co" style="left:660px;top:636px"><span class="ln" style="width:133px"></span><div class="tx"><b>플로팅 하단 탭바</b><p>스크롤 시 하단 탭바가 아래로 사라져요.<br>반대로 스크롤 하면 다시 나타나요.</p></div></div>
+</div>
+</div>
+</section>
+
+<!-- 12 SMART BULLETIN -->
+<style>
+.bt{padding:0 0 170px}
+.pcard{position:relative;max-width:1240px;margin:0 auto;border-radius:56px;background:radial-gradient(600px 400px at 85% 20%,rgba(183,166,255,.45),rgba(124,140,240,0) 70%),linear-gradient(160deg,#7C8CF0,#6477A0);padding:96px 88px 100px;overflow:hidden}
+.pcard .lb{color:#fff}
+.pcard .ds{color:#E8EBFF}
+.ba{margin-top:70px;display:grid;grid-template-columns:300px 300px minmax(0,1fr);gap:28px;align-items:center}
+.ba .bimg{width:300px;height:auto;filter:drop-shadow(0 30px 40px rgba(26,36,57,.35))}
+.frame{height:600px;border-radius:44px;border:10px solid #1A2439;background:#fff;overflow:hidden;position:relative;box-shadow:0 30px 50px rgba(26,36,57,.35)}
+.frame .cap{position:absolute;left:0;right:0;bottom:0;padding:16px;text-align:center;font-size:14px;font-weight:700;color:#fff;background:#1A2439}
+.old{padding:46px 14px 0}
+.old .pg{background:#E9E5DA;height:470px;border-radius:6px;padding:16px 12px;display:flex;flex-direction:column;gap:7px}
+.old .pg i{display:block;height:5px;border-radius:3px;background:#B9B2A2}
+.old .pg i.h{height:12px;width:60%;margin:6px auto 8px;background:#8C846F}
+.ph2{border:3px dashed rgba(255,255,255,.7);background:rgba(255,255,255,.12);height:600px;border-radius:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:#fff;font-size:15px}
+.ph2 b{font-size:18px}
+.ba .ar{font-size:40px;color:#fff;text-align:center}
+.why{display:flex;flex-direction:column;gap:16px}
+.why div{position:relative;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.32);border-radius:22px;padding:24px 26px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 18px 40px -24px rgba(26,36,57,.6)}
+.why b{display:block;font-size:19px;color:#fff;font-weight:700}
+.why p{margin-top:8px;font-size:15px;color:rgba(236,238,255,.82);line-height:1.65}
+</style>
+<section class="sec bt" id="s12">
+<div class="pcard">
+<div class="head">
+<p class="lb">Smart Bulletin</p>
+<h2 class="tt">이미지 주보에서, 어떤 화면에도 맞는 반응형 주보로</h2>
+<p class="ds">설문에서 가장 자주 쓰고, 가장 필요하다고 꼽힌 기능이에요. 그래서 MVP의 주력 화면으로 정했어요.</p>
+</div>
+<div class="ba">
+<img class="bimg" src="img/bulletin_a3.png" alt="스마트 주보 예배 탭: 날짜 선택, 예배·소식·봉사·예물·후원 탭, 사회·대표기도·설교 담당자와 예배 순서 목록">
+<img class="bimg" src="img/bulletin_b2.png" alt="스마트 주보 소식 탭: 접히는 소식 카드, 봉사 위원, 온라인 헌금 계좌 카드">
+<div class="why">
+<div><b>가장 자주, 가장 필요한 기능</b><p>자주 쓰는 기능 1위 온라인 주보 52%,<br>필요한 기능 1위 스마트 주보 50%</p></div>
+<div><b>읽고, 저장하고, 바로 연결되는 주보</b><p>성경 본문과 헌금 계좌를 바로 확인하고,<br>필요하면 PDF로 저장해 둘 수 있어요.</p></div>
+<div><b>앵커 탭으로 바로 이동</b><p>탭 하나로 원하는 섹션에 바로 닿아,<br>긴 주보도 편하게 읽어요.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 13 MY PAGE -->
+<style>
+.mp{padding:20px 0 170px}
+.mpg{margin-top:80px;position:relative;height:780px;left:-50px}
+.mpg img{position:absolute;filter:drop-shadow(0 30px 50px rgba(0,0,0,.45))}
+.mpg .a1{left:0;top:57px;width:330px}
+.mpg .tap{position:absolute;left:136px;top:230px;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:rgba(154,169,255,.4);border:1.5px solid rgba(124,140,240,.7);z-index:2;box-shadow:0 0 0 9px rgba(154,169,255,.2)}
+.mpg .a2{left:390px;top:0;width:360px}
+.mpg .flow{position:absolute;left:0;top:0;z-index:2;overflow:visible;pointer-events:none}
+</style>
+<section class="sec mp dark" id="s13">
+<div class="in">
+<div class="head">
+<p class="lb">My Page<i class="sep" aria-hidden="true"></i>교적부</p>
+<h2 class="tt">내 일정부터 목사님과의 1:1 대화까지,<br>마이페이지 한 곳에서</h2>
+<p class="ds">교적 정보와 일정, 목사님과 1:1로 나누는 기도·상담을 마이페이지에서 한 번에 관리해요.</p>
+</div>
+<div class="mpg">
+<img class="a1" src="img/myinfo.webp" alt="마이페이지 내 정보 탭: 프로필 카드와 이름·이메일·생년월일·휴대폰 입력 필드">
+<span class="tap" aria-hidden="true"></span>
+<svg class="flow" width="800" height="300" aria-hidden="true"><path d="M136 208V187H428" fill="none" stroke="#9AA9FF" stroke-width="2" stroke-dasharray="4 5"/></svg>
+<img class="a2" src="img/prayer.webp" alt="마이페이지 기도/상담 탭: 전체·기도·상담 필터 칩, 기도와 상담 요청 카드와 목사님 답글, 오른쪽 아래 + 버튼">
+<div class="co" style="left:660px;top:170px"><span class="ln" style="width:106px"></span><div class="tx"><b>탭 4개로 나눈 내 공간</b><p>내 정보<i class="sep" aria-hidden="true"></i>일정<i class="sep" aria-hidden="true"></i>기도/상담<i class="sep" aria-hidden="true"></i>문의 내역</p></div></div>
+<div class="co" style="left:668px;top:272px"><span class="ln" style="width:98px"></span><div class="tx"><b>기도와 상담을 색으로 구분</b><p>태그 색과 전체<i class="sep" aria-hidden="true"></i>기도<i class="sep" aria-hidden="true"></i>상담 필터 칩으로 걸러 봐요.</p></div></div>
+<div class="co" style="left:690px;top:368px"><span class="ln" style="width:76px"></span><div class="tx"><b>답글은 요청 카드 안에</b><p>요청 바로 아래 들여쓰기로 붙어요.</p></div></div>
+<div class="co" style="left:690px;top:554px"><span class="ln" style="width:76px"></span><div class="tx"><b>+ 버튼에서 바텀 시트로</b><p>제목<i class="sep" aria-hidden="true"></i>분류<i class="sep" aria-hidden="true"></i>날짜·시간<i class="sep" aria-hidden="true"></i>내용만 입력하면 요청돼요.</p></div></div>
+</div>
+</div>
+</section>
+
+<!-- 14 BIBLE WRITING -->
+<style>
+.bw{padding:0 0 170px}
+.bwc{max-width:1240px;margin:0 auto;border-radius:56px;background:linear-gradient(180deg,#222F4B,#1A2439);padding:96px 56px 90px 88px;overflow:hidden}
+.bwg{margin-top:70px;display:grid;grid-template-columns:minmax(0,1fr) 612px;gap:36px;align-items:center}
+.bwg .pp{display:flex;gap:12px;justify-content:flex-end;align-items:flex-start}
+.bwg .pp img{width:300px;filter:drop-shadow(0 30px 50px rgba(0,0,0,.45))}
+.bwg .pp img:last-child{margin-top:70px}
+.pts{display:flex;flex-direction:column;gap:14px}
+.pts>div{background:rgba(43,60,97,.45);border-radius:22px;padding:20px 28px}
+.pts b{display:block;font-size:21px;font-weight:600}
+.pts p{margin-top:6px;font-size:15px;color:var(--sub);line-height:1.6}
+</style>
+<section class="sec bw dark" id="s14">
+<div class="bwc">
+<div class="head">
+<p class="lb">Bible Writing</p>
+<h2 class="tt">예배가 없는 평일에도, 앱을 열 이유</h2>
+<p class="ds">필요한 기능으로 성경 타자·필사 기록(20%)이 꼽혔고, 사용 경험자는 성경 타자를 자주 쓰는 기능으로 골랐어요(30%).</p>
+</div>
+<div class="bwg">
+<div class="pts">
+<div><div><b>쓸 구절을 먼저 고르기</b><p>체크로 선택하고 하트로 저장, 장 선택과 전체 선택까지</p></div></div>
+<div><div><b>글자 크기 조절</b><p>상단 ‘가가’ 버튼으로, 50대 이상 사용자도 편하게</p></div></div>
+<div><div><b>진행이 보이는 입력</b><p>4/24절 진행 바와 오늘 쓴 절 수를 함께 보여줘요</p></div></div>
+<div><div><b>장 단위로 넘기기</b><p>하단 이전 장 및 다음 장 버튼으로 흐름을 이어가요</p></div></div>
+</div>
+<div class="pp">
+<img src="img/bible_a.png" alt="성경 필사 구절 선택 화면: 창세기 12장, 구절마다 체크와 하트, 글자 크기와 장 선택 버튼">
+<img src="img/bible_b.png" alt="성경 필사 입력 화면: 창세기 3장 4절, 4/24절 진행 바, 오늘 쓴 절 수, 이전 장·다음 장 버튼">
+</div>
+</div>
+</div>
+</section>
+
+<!-- 15 WEB -->
+<style>
+.wb{padding:20px 0 170px;background:radial-gradient(700px 400px at 50% 70%,rgba(124,140,240,.22),rgba(26,36,57,0) 70%),var(--bg)}
+.wb img.pc{margin:70px auto 0;width:980px;filter:drop-shadow(0 40px 60px rgba(0,0,0,.5));-webkit-mask-image:linear-gradient(180deg,#000 62%,rgba(0,0,0,.25) 88%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,rgba(0,0,0,.25) 88%,transparent 100%)}
+.chips{margin-top:50px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.chips span{padding:12px 22px;border-radius:999px;border:1.5px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(120deg,#B7A6FF 0%,#7C8CF0 45%,#3D5588 100%) border-box;font-size:16px;color:var(--ink)}
+</style>
+<section class="sec wb" id="s15">
+<div class="in">
+<div class="head c">
+<p class="lb">Web</p>
+<h2 class="tt">모바일 컴포넌트를 그대로 넓힌 PC 화면</h2>
+<p class="ds">처음 방문하는 사람은 웹에서 교회를 만나요.<br>같은 검색창, 같은 메뉴 묶음, 같은 컬러로 앱과 이어지게 했어요.</p>
+</div>
+<img class="pc" src="img/pc_menu2.webp" alt="iMac에 띄운 옥길교회 웹사이트: GNB 메뉴를 펼쳐 교회소개·예배·주일학교·선교·양육·교회소식의 하위 메뉴가 한 번에 보이는 화면">
+<div class="chips"><span>GNB 6개 = 앱 메뉴 5개 묶음 + 예배·방송</span><span>히어로 안의 검색창</span><span>앱과 같은 컬러·버튼</span></div>
+</div>
+</section>
+
+<!-- 16 DESIGN SYSTEM -->
+<style>
+.dsy{padding:0 0 170px}
+.cols{margin-top:70px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.sw{border-radius:24px;overflow:hidden;background:var(--card)}
+.sw div{height:170px}
+.sw p{padding:16px 20px 20px;font-size:15px;color:var(--sub);line-height:1.5}
+.sw p b{display:block;font-size:17px;color:var(--ink);font-weight:700}
+.palk{margin-top:56px;font-size:15px;font-weight:700;color:var(--label)}
+.palk+.gray{margin-top:14px}
+.gray.navy div{height:150px;font-size:13px}
+.gray{margin-top:16px;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));border-radius:20px;overflow:hidden}
+.gray div{height:90px;display:flex;align-items:flex-end;padding:10px;font-size:12px;font-weight:600}
+.comp{margin-top:56px}
+.cb{background:var(--card);border-radius:28px;padding:34px 44px 44px}
+.cb .lb{font-size:18px;margin:0}
+.cb ul{margin:20px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.cb li{padding:10px 18px;border-radius:12px;background:#2B3C61;font-size:15px}
+.cb p{margin-top:24px;font-size:16px;color:var(--sub);line-height:1.7}
+.cbd{margin-top:10px!important;font-size:16px;color:var(--sub);line-height:1.7}
+.dsg{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pn{background:radial-gradient(120% 80% at 0% 0%,rgba(183,166,255,.22),rgba(183,166,255,0) 60%),linear-gradient(165deg,#F1F2FA 0%,#E2E6F3 100%);border-radius:22px;padding:24px 22px 26px;color:#1A2439;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 14px 30px -18px rgba(8,12,24,.6)}
+.pn.w2{grid-column:span 2}
+.pn .pt{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#6477A0;margin:0 0 16px}
+.pn img{display:block;height:auto}
+.pn .stk{display:flex;flex-direction:column;gap:10px}
+.pn .stk img{width:100%}
+.pn .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}
+.pn .stk+.row,.pn .pt+.row{margin-top:0}.pn .stk+.row{margin-top:16px}
+.pn .pill{height:38px;width:auto}
+.pn .dchip{height:32px;width:auto}
+.pn .nav{height:56px;width:auto}
+.pn .ddt{height:36px;width:auto}
+.pn .ddl{width:190px;margin-top:8px;filter:drop-shadow(0 6px 14px rgba(26,36,57,.08))}
+.pn .pop{gap:16px;flex-wrap:nowrap}.pn .pop img{width:calc(50% - 8px)}
+.pn .ics{display:flex;flex-direction:column;gap:26px}
+.pn .ir{display:flex;align-items:center;gap:22px}
+.pn .ics img{width:26px;height:26px;object-fit:contain}
+
+</style>
+<section class="sec dsy" id="s16">
+<div class="in">
+<div class="head">
+<p class="lb">Design System</p>
+<h2 class="tt">하나의 남색 팔레트로, 통일된 서비스 경험</h2>
+<p class="ds">교회 로고는 교회마다 바뀌어도, 화면은 같은 남색과 그레이 팔레트로 맞췄어요.</p>
+</div>
+<p class="palk">Navy<i class="sep" aria-hidden="true"></i>Primary</p>
+<div class="gray navy">
+<div style="background:#ECEEF3;color:#1A2439">ECEEF3</div><div style="background:#D0D6E2;color:#1A2439">D0D6E2</div><div style="background:#ACB6CC;color:#1A2439">ACB6CC</div><div style="background:#7D8DAF;color:#1A2439">7D8DAF</div><div style="background:#6477A0;color:#fff">6477A0</div><div style="background:#3D5588;color:#fff">3D5588</div><div style="background:#384D7C;color:#fff">384D7C</div><div style="background:#2B3C61;color:#fff">2B3C61</div><div style="background:#222F4B;color:#fff">222F4B</div><div style="background:#1A2439;color:#fff;box-shadow:inset 0 0 0 1px #2B3C61">1A2439</div>
+</div>
+<p class="palk">Gray</p>
+<div class="gray">
+<div style="background:#FAFAFB;color:#1A2439">FAFAFB</div><div style="background:#F2F3F5;color:#1A2439">F2F3F5</div><div style="background:#E8EAED;color:#1A2439">E8EAED</div><div style="background:#DDE0E5;color:#1A2439">DDE0E5</div><div style="background:#D3D6DD;color:#1A2439">D3D6DD</div><div style="background:#C9CDD6;color:#1A2439">C9CDD6</div><div style="background:#ABAEB6;color:#1A2439">ABAEB6</div><div style="background:#8F9298;color:#fff">8F9298</div><div style="background:#73757A;color:#fff">73757A</div><div style="background:#5A5C60;color:#fff">5A5C60</div>
+</div>
+<div class="comp">
+<div class="cb"><p class="lb">Components</p><div class="dsg"><div class="pn"><p class="pt">Button</p><div class="stk"><img src="img/ds/btn_primary.png" alt="Primary 버튼"><img src="img/ds/btn_secondary.png" alt="Secondary 버튼"><img src="img/ds/btn_ghost.png" alt="Ghost 버튼"><img src="img/ds/btn_disabled.png" alt="Disabled 버튼"></div></div><div class="pn"><p class="pt">Input</p><div class="stk"><img src="img/ds/in_placeholder.png" alt="입력 필드 placeholder"><img src="img/ds/in_default.png" alt="입력 필드 기본"><img src="img/ds/in_success.png" alt="입력 필드 성공"><img src="img/ds/in_error.png" alt="입력 필드 오류"></div></div><div class="pn"><p class="pt">Chip<i class="sep" aria-hidden="true"></i>Tab<i class="sep" aria-hidden="true"></i>Dropdown</p><div class="row"><img class="pill" src="img/ds/pill_on.png" alt="라운드 버튼 선택"><img class="pill" src="img/ds/pill_off.png" alt="라운드 버튼 기본"><img class="pill" src="img/ds/pill_dis.png" alt="라운드 버튼 비활성"></div><div class="row"><img class="nav" src="img/ds/nav_default.png" alt="탭 기본"><img class="nav" src="img/ds/nav_selected.png" alt="탭 선택"></div><div class="row dd"><img class="ddt" src="img/ds/dd_trigger.png" alt="드롭다운"></div><img class="ddl" src="img/ds/dd_list.png" alt="드롭다운 목록"></div><div class="pn w2"><p class="pt">Popup</p><div class="row pop"><img src="img/ds/pop_alert.png" alt="알림 팝업: 잘못된 접근입니다"><img src="img/ds/pop_confirm.png" alt="확인 팝업: 로그인이 필요한 서비스입니다"></div></div><div class="pn"><p class="pt">Icon</p><div class="ics"><div class="ir"><span><img src="img/ds/icon-home-selected.svg" alt="홈"></span><span><img src="img/ds/icon-worship.svg" alt="예배"></span><span><img src="img/ds/icon-bible.svg" alt="성경"></span><span><img src="img/ds/icon-calendar.svg" alt="캘린더"></span><span><img src="img/ds/icon-user.svg" alt="마이페이지"></span></div><div class="ir"><span><img src="img/ds/search-sm.svg" alt="검색"></span><span><img src="img/ds/bell-01.svg" alt="알림"></span><span><img src="img/ds/menu-01.svg" alt="메뉴"></span><span><img src="img/ds/chevron-down-1.svg" alt="펼치기"></span></div><div class="ir"><span><img src="img/ds/heart-rounded.svg" alt="하트"></span><span><img src="img/ds/icon-check-checked.svg" alt="체크"></span><span><img src="img/ds/icon-check-box-checked.svg" alt="체크박스"></span></div><div class="ir"><span><img src="img/ds/icon-main-menu-01.svg" alt="교회소개"></span><span><img src="img/ds/icon-main-menu-02.svg" alt="행사·소식"></span><span><img src="img/ds/icon-main-menu-03.svg" alt="스마트 주보"></span><span><img src="img/ds/icon-main-menu-04.svg" alt="교적부"></span></div></div></div></div></div>
+</div>
+</div>
+</section>
+
+<!-- 17 COLLAB + RETRO -->
+<style>
+.rt{padding:0 0 170px}
+.rtg{margin-top:70px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rc{background:var(--card);border-radius:28px;padding:40px 38px 44px}
+.rc .k{font-size:15px;font-weight:700;color:var(--label)}
+.rc h3{margin-top:14px;font-size:23px;font-weight:600;letter-spacing:-.02em;line-height:1.4}
+.rc p{margin-top:14px;font-size:16px;color:var(--sub);line-height:1.7}
+.rc.hi{background:linear-gradient(150deg,#7C8CF0,#3D5588)}
+.rc.hi .k{color:#E8EBFF}
+.rc.hi p{color:#EEF0FF}
+.res2{margin-top:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.big2{border:1.5px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(120deg,#B7A6FF 0%,#7C8CF0 45%,#3D5588 100%) border-box;border-radius:28px;padding:36px 40px;display:flex;align-items:baseline;gap:20px}
+.big2 b{font-size:52px;font-weight:700;color:#fff;letter-spacing:-.03em;line-height:1}
+.big2 span{font-size:17px;color:var(--sub)}
+.big2{position:relative;overflow:hidden}
+.chl{position:absolute;right:44px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:14px;padding:2px 0;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 46%,#000 54%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 46%,#000 54%,transparent 100%);pointer-events:none}
+.chl img{height:34px;width:auto;opacity:.45}
+</style>
+<section class="sec rt" id="s17">
+<div class="in">
+<div class="head">
+<p class="lb">Collaboration &amp; Retrospect</p>
+<h2 class="tt">현업 팀원 5명, 1주 스프린트로 출시까지</h2>
+</div>
+<div class="res2">
+<div class="big2"><b>2026.12</b><span>정식 출시</span></div>
+<div class="big2"><b>2</b><span>교회 계약</span><div class="chl" aria-hidden="true"><img src="img/logo_okgil.png" alt=""><img src="img/logo_saebit.png" alt=""></div></div>
+</div>
+<div class="rtg">
+<div class="rc"><p class="k">Collaboration</p><h3>매주 주말 회의로<br>진행 상황을 맞췄어요</h3><p>1주 단위 스프린트로 일하며, 기능 범위와 우선순위를 문서로 합의한 뒤 디자인과 개발에 들어갔어요.</p></div>
+<div class="rc"><p class="k">Retrospect</p><h3>표본의 한계를<br>알고 읽었어요</h3><p>인터뷰는 4건이었고, 설문은 20대·청년부 비중이 높았어요. 다른 세대의 목소리를<br>더 듣지 못한 점이 아쉬워요.</p></div>
+<div class="rc hi"><p class="k">Next</p><h3>실제 사용 데이터로<br>다시 검증할 차례예요</h3><p>출시 후 기능별 사용 데이터로<br>‘매주 쓰는 기능부터’라는 기준이<br>맞았는지 확인하려고 해요.</p></div>
+</div>
+</div>
+</section>
+
+<!-- 18 THANK YOU -->
+<style>
+.ty{height:820px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#141C2E}
+.ty .bgs{position:absolute;left:50%;top:50%;width:440px;transform:translate(-50%,-56%);opacity:.16;filter:blur(14px)}
+.ty h2{position:relative;font-size:64px;line-height:1.2;font-weight:600;text-align:center;letter-spacing:-.02em;color:#E3E1FF;background:radial-gradient(45% 110% at 5% 15%,#F4F1FF 0%,rgba(244,241,255,0) 70%),radial-gradient(40% 120% at 35% 100%,#6F7FEA 0%,rgba(111,127,234,0) 75%),radial-gradient(35% 110% at 62% 5%,#D9D0FF 0%,rgba(217,208,255,0) 70%),radial-gradient(45% 130% at 95% 85%,#A58FFF 0%,rgba(165,143,255,0) 75%),linear-gradient(90deg,#9AA9FF,#B7A6FF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ty .ft{position:absolute;bottom:70px;display:flex;gap:18px;font-size:17px;color:#55648A;font-weight:600;opacity:.7}
+.ty .ft b{color:#6477A0;margin-left:10px}
+</style>
+<section class="sec ty" id="s18">
+<img class="bgs" src="img/symbol.svg" alt="" aria-hidden="true">
+<h2>THANK YOU</h2>
+<p class="ft"><span>Service<b>ToGather</b></span><span>|</span><span>Time Line<b>2026.06 – 2026.11</b></span></p>
+</section>
+
+<style>
+.totop{position:fixed;right:32px;bottom:32px;z-index:50;width:60px;height:60px;border-radius:50%;border:0;padding:0;cursor:pointer;display:grid;place-items:center;
+background:radial-gradient(120% 120% at 30% 20%,rgba(255,255,255,.55),rgba(255,255,255,.12) 55%,rgba(255,255,255,.06));
+backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
+box-shadow:inset 0 1px 1px rgba(255,255,255,.7),inset 0 -6px 14px rgba(124,140,240,.18),0 14px 30px -10px rgba(8,12,24,.55);
+opacity:0;transform:translateY(24px) scale(.8);pointer-events:none;transition:opacity .35s ease,transform .45s cubic-bezier(.34,1.56,.64,1)}
+.totop::before{content:"";position:absolute;inset:0;border-radius:50%;padding:1.5px;background:radial-gradient(60% 80% at 0% 0%,#C9BDFF,rgba(201,189,255,0) 70%),radial-gradient(60% 80% at 100% 100%,#9AA9FF,rgba(154,169,255,0) 70%),linear-gradient(135deg,rgba(183,166,255,.95),rgba(61,85,136,.4) 45%,rgba(124,140,240,.35) 60%,rgba(154,169,255,.95));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+.totop svg{width:24px;height:24px;position:relative;filter:drop-shadow(0 1px 2px rgba(26,36,57,.35))}
+.totop.on{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+.totop:focus-visible{outline:2px solid #B7A6FF;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.totop{transition:opacity .2s}}
+</style>
+<button class="totop" type="button" aria-label="맨 위로 이동"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button>
+<script>
+(function(){var b=document.querySelector('.totop');if(!b)return;
+var f=function(){b.classList.toggle('on',(window.scrollY||document.documentElement.scrollTop)>600)};
+window.addEventListener('scroll',f,{passive:true});f();
+b.addEventListener('click',function(){var r=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:r?'auto':'smooth'})});})();
+</script>
+<!-- 포트폴리오로 돌아가기 -->
+<style>
+.pf-back{position:fixed;left:16px;bottom:16px;z-index:9999;padding:9px 16px;border-radius:999px;background:rgba(20,28,46,.72);border:1px solid rgba(183,166,255,.28);color:#ECEEF3;font:600 13px/1.2 "Pretendard Variable",Pretendard,sans-serif;text-decoration:none;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 28px -12px rgba(0,0,0,.6);transition:background .25s,transform .25s}
+.pf-back:hover{background:rgba(46,67,114,.85);transform:translateY(-2px)}
+</style>
+<a class="pf-back" href="../#projects">← Portfolio</a>
+</body>
+</html>

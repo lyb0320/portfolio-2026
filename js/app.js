@@ -39,6 +39,7 @@
       id: 'togather', art: 'linear-gradient(150deg,#6F86F2 0%,#A99CF7 45%,#E9DDFF 100%)', files: [{ img: '', color: '#8EA2FF' }, { img: '', color: '#B3A3FF' }, { img: '', color: '#D6DEFF' }], name: 'ToGather', featured: true,
       meta: 'Responsive Web', tag: 'Live Service',
       thumb: 'linear-gradient(135deg,#DDE6FF,#F3E9FF)',
+      link: 'togather/',
       slides: makeSlides({ 0: { side: ['Live Service · Responsive Web<br>2026.12 출시 예정'], meta: ['Live Service', 'Responsive Web', '2026.12 출시 예정'] } }),
     },
     { id: 'whipped', art: 'linear-gradient(150deg,#F29A86 0%,#F7C3A6 50%,#FFEBDD 100%)', files: [{ img: '', color: '#FF9F87' }, { img: '', color: '#FFC39C' }, { img: '', color: '#FFE1CF' }], name: 'Whipped', meta: 'Adaptive Web Design', thumb: 'linear-gradient(135deg,#FFF1DA,#FFE2E6)',
