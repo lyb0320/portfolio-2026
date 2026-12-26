@@ -775,9 +775,9 @@ h1,h2,h3,p{margin:0}
 
 <style>
 .totop{position:fixed;right:32px;bottom:32px;z-index:50;width:60px;height:60px;border-radius:50%;border:0;padding:0;cursor:pointer;display:grid;place-items:center;
-background:radial-gradient(120% 120% at 30% 20%,rgba(255,255,255,.55),rgba(255,255,255,.12) 55%,rgba(255,255,255,.06));
+background:radial-gradient(120% 120% at 30% 20%,rgba(255,255,255,.28),rgba(255,255,255,.06) 55%,rgba(255,255,255,.02));
 backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
-box-shadow:inset 0 1px 1px rgba(255,255,255,.7),inset 0 -6px 14px rgba(124,140,240,.18),0 14px 30px -10px rgba(8,12,24,.55);
+box-shadow:inset 0 1px 1px rgba(255,255,255,.55),inset 0 -6px 14px rgba(124,140,240,.12),0 14px 30px -10px rgba(8,12,24,.55);
 opacity:0;transform:translateY(24px) scale(.8);pointer-events:none;transition:opacity .35s ease,transform .45s cubic-bezier(.34,1.56,.64,1)}
 .totop::before{content:"";position:absolute;inset:0;border-radius:50%;padding:1.5px;background:radial-gradient(60% 80% at 0% 0%,#C9BDFF,rgba(201,189,255,0) 70%),radial-gradient(60% 80% at 100% 100%,#9AA9FF,rgba(154,169,255,0) 70%),linear-gradient(135deg,rgba(183,166,255,.95),rgba(61,85,136,.4) 45%,rgba(124,140,240,.35) 60%,rgba(154,169,255,.95));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
 .totop svg{width:24px;height:24px;position:relative;filter:drop-shadow(0 1px 2px rgba(26,36,57,.35))}
@@ -793,11 +793,5 @@ var f=function(){b.classList.toggle('on',(window.scrollY||document.documentEleme
 window.addEventListener('scroll',f,{passive:true});f();
 b.addEventListener('click',function(){var r=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:r?'auto':'smooth'})});})();
 </script>
-<!-- 포트폴리오로 돌아가기 -->
-<style>
-.pf-back{position:fixed;left:16px;bottom:16px;z-index:9999;padding:9px 16px;border-radius:999px;background:rgba(20,28,46,.72);border:1px solid rgba(183,166,255,.28);color:#ECEEF3;font:600 13px/1.2 "Pretendard Variable",Pretendard,sans-serif;text-decoration:none;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 28px -12px rgba(0,0,0,.6);transition:background .25s,transform .25s}
-.pf-back:hover{background:rgba(46,67,114,.85);transform:translateY(-2px)}
-</style>
-<a class="pf-back" href="../#projects">← Portfolio</a>
 </body>
 </html>
