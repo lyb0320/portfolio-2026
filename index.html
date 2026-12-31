@@ -214,9 +214,11 @@
 
     <!-- 02. 자기소개 -->
     <section class="view view--intro" data-view="intro">
-      <div class="page page--chat">
-        <div class="qa rise" style="--d:0">
-          <p class="bubble">Information?</p>
+      <div class="page page--chat about">
+        <!-- 들어오면 질문이 '전송'되고, 입력 중 표시 뒤 답변(박스)이 차례로 나옴 : js/about.js -->
+        <p class="bubble ask">Tell me about Yaebin Lim, the UI/UX designer.</p>
+        <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="qa box">
           <h3 class="sec-title">INFORMATION</h3>
           <dl class="info">
             <dt>NAME</dt><dd><b>임예빈</b> <span class="muted">Yaebin Lim</span></dd>
@@ -225,31 +227,17 @@
             <dt>LANGUAGE</dt><dd>Korean <span class="muted">(Native)</span> <span class="sep">·</span> English <span class="muted">(Business)</span> <span class="sep">·</span> French <span class="muted">(Conversational)</span></dd>
             <dt>CONTACT</dt><dd><b>E-MAIL.</b> lyb0320@naver.com</dd>
           </dl>
-          <div class="actions">
-            <button class="icon-btn sm" aria-label="복사"><svg><use href="#i-copy"/></svg></button>
-            <button class="icon-btn sm" aria-label="좋아요"><svg><use href="#i-like"/></svg></button>
-            <button class="icon-btn sm" aria-label="읽어주기"><svg><use href="#i-speaker"/></svg></button>
-            <button class="icon-btn sm" aria-label="공유"><svg><use href="#i-share"/></svg></button>
-          </div>
         </div>
 
-        <div class="qa rise" style="--d:1.5">
-          <p class="bubble">Education?</p>
+        <div class="qa box">
           <h3 class="sec-title">EDUCATION</h3>
-          <dl class="info info--wide">
+          <dl class="info info--wide tl">
             <dt>2020.03 - 2024.08</dt><dd>서울시립대학교 <span class="muted">(경영학부 졸업)</span></dd>
             <dt>2017.03 - 2020.02</dt><dd>대원외국어고등학교 <span class="muted">(졸업)</span></dd>
           </dl>
-          <div class="actions">
-            <button class="icon-btn sm" aria-label="복사"><svg><use href="#i-copy"/></svg></button>
-            <button class="icon-btn sm" aria-label="좋아요"><svg><use href="#i-like"/></svg></button>
-            <button class="icon-btn sm" aria-label="읽어주기"><svg><use href="#i-speaker"/></svg></button>
-            <button class="icon-btn sm" aria-label="공유"><svg><use href="#i-share"/></svg></button>
-          </div>
         </div>
 
-        <div class="qa rise" style="--d:3">
-          <p class="bubble">Certificates?</p>
+        <div class="qa box">
           <h3 class="sec-title">CERTIFICATES</h3>
           <dl class="info info--wide">
             <dt>2025.03</dt><dd>GTQ 포토샵 1급</dd>
@@ -264,8 +252,7 @@
           </dl>
         </div>
 
-        <div class="qa">
-          <p class="bubble">Tools?</p>
+        <div class="qa box">
           <h3 class="sec-title">TOOLS</h3>
           <!-- 활용도(0~100): style="--v" 로 조절. 화면에 들어오면 막대가 채워짐 -->
           <ul class="tools">
@@ -278,11 +265,10 @@
           </ul>
         </div>
 
-        <div class="qa">
-          <p class="bubble">Experience?</p>
+        <div class="qa box">
           <h3 class="sec-title">EXPERIENCE</h3>
           <!-- 기간은 data-start / data-end(YYYY-MM)로 자동 계산 · data-end 비우면 '재직 중' + 오늘 기준 -->
-          <ul class="exp">
+          <ul class="exp tl">
             <li class="exp__item is-now" data-start="2025-11" data-end=""><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">두란노서원 플랫폼사업부 UIUX 디자이너</p></li>
             <li class="exp__item" data-start="2025-04" data-end="2025-09"><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">봄아카데미 실무 프로젝트 기반 UIUX 모바일 웹 디자인 부트캠프 수료 <span class="muted">(Figma)</span></p></li>
             <li class="exp__item" data-start="2024-01" data-end="2024-01"><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">Toulouse Business School (프랑스) 단기 교환학생 수료</p></li>
@@ -291,6 +277,12 @@
             <li class="exp__item" data-start="2023-06" data-end="2023-06"><p class="exp__when"><span class="exp__range"></span><span class="exp__dur"></span></p><p class="exp__what">DB인재개발원 기업경영 체험스쿨 수료</p></li>
           </ul>
         </div>
+        <div class="actions answer-actions">
+            <button class="icon-btn sm" aria-label="복사"><svg><use href="#i-copy"/></svg></button>
+            <button class="icon-btn sm" aria-label="좋아요"><svg><use href="#i-like"/></svg></button>
+            <button class="icon-btn sm" aria-label="읽어주기"><svg><use href="#i-speaker"/></svg></button>
+            <button class="icon-btn sm" aria-label="공유"><svg><use href="#i-share"/></svg></button>
+          </div>
       </div>
 
       <form class="chatbar chatbar--dock js-search" role="search">
@@ -410,5 +402,6 @@
 <script src="js/strips.js"></script>
 <script src="js/app.js"></script>
 <script src="js/cursor.js"></script>
+<script src="js/about.js"></script>
 </body>
 </html>
