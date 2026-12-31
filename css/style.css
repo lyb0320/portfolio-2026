@@ -172,20 +172,20 @@ html.tf body { transition: background-color var(--tf-dur, .6s) ease; }
 .blob { position: absolute; border-radius: 50%; filter: blur(30px); will-change: transform, opacity; animation: driftA 14s ease-in-out infinite; }
 .blob--lilac, .blob--plum, .blob--teal { animation-name: driftC; animation-duration: 16s; }
 .blob--blue, .blob--indigo { animation-name: driftB; animation-duration: 18s; }
-/* 색 변화 : 다른 색 덩어리가 천천히 나타났다 사라지며 전체 색감이 바뀜 */
-.blob--pink   { left: 30%; top: -18%; width: 56vw; height: 86vh; background: radial-gradient(closest-side, #FBDDEB 0%, rgba(251,221,235,.7) 45%, rgba(251,221,235,0) 100%); animation: driftB 17s ease-in-out infinite, tint 12s ease-in-out infinite; }
-.blob--mint   { left: -10%; bottom: -24%; width: 58vw; height: 88vh; background: radial-gradient(closest-side, #D3F2EA 0%, rgba(211,242,234,.7) 45%, rgba(211,242,234,0) 100%); animation: driftC 19s ease-in-out infinite, tint 12s ease-in-out -6s infinite; }
-.blob--teal   { left: 20%; bottom: -20%; width: 60vw; height: 90vh; background: radial-gradient(closest-side, rgba(30, 110, 130, .40), rgba(30, 110, 130, 0)); animation: driftC 17s ease-in-out infinite, tint 12s ease-in-out infinite; }
-.blob--purple { right: 0%; top: -16%; width: 54vw; height: 84vh; background: radial-gradient(closest-side, rgba(110, 72, 180, .42), rgba(110, 72, 180, 0)); animation: driftA 19s ease-in-out infinite, tint 12s ease-in-out -6s infinite; }
+/* 색 변화 : 같은 두 색 계열 안에서 진하기·위치가 천천히 바뀜 */
+.blob--pink   { left: 30%; top: -18%; width: 56vw; height: 86vh; background: radial-gradient(closest-side, #E4DCFA 0%, rgba(228,220,250,.7) 45%, rgba(228,220,250,0) 100%); animation: driftB 17s ease-in-out infinite, tint 12s ease-in-out infinite; }
+.blob--mint   { left: -10%; bottom: -24%; width: 58vw; height: 88vh; background: radial-gradient(closest-side, #D3DDFA 0%, rgba(211,221,250,.7) 45%, rgba(211,221,250,0) 100%); animation: driftC 19s ease-in-out infinite, tint 12s ease-in-out -6s infinite; }
+.blob--teal   { left: 20%; bottom: -20%; width: 60vw; height: 90vh; background: radial-gradient(closest-side, rgba(58, 84, 170, .45), rgba(58, 84, 170, 0)); animation: driftC 17s ease-in-out infinite, tint 12s ease-in-out infinite; }
+.blob--purple { right: 0%; top: -16%; width: 54vw; height: 84vh; background: radial-gradient(closest-side, rgba(106, 78, 176, .42), rgba(106, 78, 176, 0)); animation: driftA 19s ease-in-out infinite, tint 12s ease-in-out -6s infinite; }
 @keyframes tint { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
 @keyframes driftA { 0%,100% { transform: translate3d(0,0,0) scale(1); } 33% { transform: translate3d(24vw, 16vh, 0) scale(1.18); } 66% { transform: translate3d(8vw, -14vh, 0) scale(.88); } }
 @keyframes driftB { 0%,100% { transform: translate3d(0,0,0) scale(1); } 33% { transform: translate3d(-26vw, 14vh, 0) scale(.86); } 66% { transform: translate3d(-10vw, -16vh, 0) scale(1.16); } }
 @keyframes driftC { 0%,100% { transform: translate3d(0,0,0) scale(1); } 33% { transform: translate3d(-20vw, -18vh, 0) scale(1.2); } 66% { transform: translate3d(22vw, 12vh, 0) scale(.86); } }
-.blob--cream  { left: -14%; top: -6%;  width: 62vw; height: 92vh; background: radial-gradient(closest-side, #FFF0D2 0%, rgba(255,243,220,.75) 45%, rgba(255,246,230,0) 100%); }
-.blob--lilac  { left: 28%;  top: 16%;  width: 44vw; height: 70vh; background: radial-gradient(closest-side, #E1E1EC 0%, rgba(226,226,238,.6) 50%, rgba(226,226,238,0) 100%); animation-delay: -6s; }
+.blob--cream  { left: -14%; top: -6%;  width: 62vw; height: 92vh; background: radial-gradient(closest-side, #E6DEFA 0%, rgba(230,222,250,.75) 45%, rgba(230,222,250,0) 100%); }
+.blob--lilac  { left: 28%;  top: 16%;  width: 44vw; height: 70vh; background: radial-gradient(closest-side, #DCE3FA 0%, rgba(220,227,250,.6) 50%, rgba(220,227,250,0) 100%); animation-delay: -6s; }
 .blob--blue   { right: -12%; top: 6%;  width: 64vw; height: 100vh; background: radial-gradient(closest-side, #D9E1FA 0%, rgba(220,228,250,.8) 50%, rgba(220,228,250,0) 100%); animation-delay: -12s; }
-/* dark : 라이트의 크림 → 웜 앰버(아주 어둡게), 페리윙클 → 딥 네이비 블루 */
-.blob--violet { left: -12%; top: -4%; width: 60vw; height: 90vh; background: radial-gradient(closest-side, rgba(120, 92, 52, .30), rgba(120, 92, 52, 0)); }
+/* 배경 색은 테마마다 두 가지만 : 라이트 = 페리윙클 블루 + 라벤더 / 다크 = 인디고 블루 + 바이올렛 */
+.blob--violet { left: -12%; top: -4%; width: 60vw; height: 90vh; background: radial-gradient(closest-side, rgba(92, 70, 160, .36), rgba(92, 70, 160, 0)); }
 .blob--indigo { right: -12%; top: 8%;  width: 66vw; height: 100vh; background: radial-gradient(closest-side, rgba(52, 78, 150, .48), rgba(52, 78, 150, 0)); animation-delay: -8s; }
 .blob--plum   { left: 26%; top: 18%; width: 46vw; height: 70vh; background: radial-gradient(closest-side, rgba(70, 80, 110, .35), rgba(70, 80, 110, 0)); animation-delay: -14s; }
 
@@ -309,12 +309,12 @@ html[data-theme="dark"] .sidebar::after  { opacity: 1; }
 /* profile : 사진 카드 — 사진이 카드 전체를 채우고, 아래쪽 상체가 흐려지며 이름 · 소개로 이어짐 */
 .profile { margin-top: auto; transition: opacity .35s ease .25s, transform .6s var(--ease-out) .2s; }
 .profile__card {
-  position: relative; overflow: hidden; height: 352px; border-radius: 26px; isolation: isolate;
+  position: relative; overflow: hidden; height: clamp(280px, calc(100vh - 380px), 352px); border-radius: 26px; isolation: isolate;
   background: linear-gradient(180deg, #E6EAF5 0%, #EEF0F8 55%, #F4F5FA 100%);
   box-shadow: 0 22px 44px -26px rgba(40, 52, 100, .45);
 }
 .profile__photo { position: absolute; inset: 0; }
-.profile__photo img { position: absolute; left: 50%; top: 20px; width: 108%; height: auto; transform: translateX(-50%); }
+.profile__photo img { position: absolute; left: 50%; top: 26px; height: calc(100% - 26px); width: auto; max-width: none; transform: translateX(-50%); }
 /* 흐림 : 사진 속 상체는 아래로 갈수록 이미 흐려져 있고(profile-card.png), 그 위에 밝은 막을 깔아 글자와 이어짐 */
 .profile__body {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 16px 14px;
@@ -339,7 +339,6 @@ html[data-theme="dark"] .sidebar::after  { opacity: 1; }
 html[data-theme="dark"] .profile__card { background: linear-gradient(180deg, #2A3048 0%, #222739 60%, #1B1F2E 100%); box-shadow: 0 22px 44px -26px rgba(0,0,0,.7); }
 html[data-theme="dark"] .profile__body { background: linear-gradient(to bottom, rgba(26,29,42,0) 0%, rgba(26,29,42,.55) 34%, rgba(26,29,42,.92) 72%); }
 html[data-theme="dark"] .profile__btn { background: rgba(255,255,255,.12); box-shadow: none; }
-@media (max-height: 760px) { .profile__card { height: 300px; } .profile__photo img { width: 92%; top: 16px; } }
 
 /* ----- collapsed ----- */
 .app.sb-collapsed .sidebar {
@@ -852,7 +851,6 @@ html[data-theme="dark"] .chip { box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 
   .page, .page--chat { width: calc(100% - 40px); padding-top: 24px; }
   .page--career { width: calc(100% - 32px); padding-top: 24px; }
   .profile__card { height: 300px; }
-  .profile__photo img { width: 92%; top: 16px; }
 }
 
 
@@ -1143,10 +1141,9 @@ html[data-theme="dark"]  .cursor-halo { --halo: rgba(255, 255, 255, .46); }
   transition: opacity .5s ease, transform .5s var(--ease-out), filter .5s ease;
 }
 .about .sec-title {
-  display: inline-flex; align-items: center; gap: 8px; margin: 0 0 4px; padding: 0; border: 0;
-  font-size: 12px; font-weight: 700; letter-spacing: .12em; color: var(--accent);
+  display: block; margin: 0 0 4px; padding: 0; border: 0;
+  font-size: 13px; font-weight: 800; letter-spacing: 0; color: var(--accent);
 }
-.about .sec-title::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-grad); }
 .about .info { padding: 16px 0 6px; row-gap: 20px; }
 .about .exp { padding-top: 8px; }
 .about .answer-actions { margin-top: 4px; }
@@ -1168,28 +1165,12 @@ html[data-theme="dark"] .about .qa.box { background: linear-gradient(135deg, rgb
 @keyframes boxIn { from { opacity: 0; transform: translateY(14px) scale(.985); } to { opacity: 1; transform: none; } }
 @keyframes rowIn { from { opacity: 0; transform: translateY(6px); filter: blur(3px); } to { opacity: 1; transform: none; filter: none; } }
 
-/* 포커스 스크롤 : 읽는 위치의 박스만 선명하게 (등장 애니메이션이 끝난 뒤) */
-.about.is-focusing .box { animation: none; }
-.about.is-focusing .box:not(.is-focus) { opacity: .45; transform: scale(.98); filter: saturate(.6); }
-@media (max-width: 900px) { .about.is-focusing .box:not(.is-focus) { opacity: .6; transform: none; } }
+/* 스크롤 모션 : 아래에서 들어오는 박스가 살짝 작게 떠 있다가 제자리로 올라옴 (흐림 없음) */
+.about.is-scrollfx .box { animation: none; transform: translateY(calc(var(--enter, 0) * 46px)) scale(calc(1 - var(--enter, 0) * .04)); opacity: calc(1 - var(--enter, 0) * .55); transition: none; will-change: transform, opacity; }
 
-/* 타임라인 : 스크롤에 맞춰 선이 그려지고 점이 톡 */
-.about .tl { position: relative; padding-left: 26px; --tl: 0; }
-.about .tl::before { content: ""; position: absolute; left: 6px; top: 22px; bottom: 18px; width: 2px; border-radius: 2px; background: var(--line); }
-.about .tl::after { content: ""; position: absolute; left: 6px; top: 22px; bottom: 18px; width: 2px; border-radius: 2px; background: var(--accent-grad); transform-origin: top; transform: scaleY(var(--tl)); }
-.about .tl > dt, .about .tl > li { position: relative; }
-.about .tl > dt::before, .about .tl > li::before {
-  content: ""; position: absolute; left: -25px; top: .3em; width: 10px; height: 10px; border-radius: 50%; z-index: 1;
-  background: var(--bg); border: 2px solid var(--line); transform: scale(.6);
-  transition: transform .4s var(--ease-out-back), border-color .3s, background .3s;
-}
-.about .tl > li::before { top: 18px; }
-.about .tl > .is-hit::before { transform: scale(1); border-color: var(--accent); background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent); }
-.about .tl > .is-now.is-hit::before { animation: nowPulse 1.8s ease-in-out infinite; }
-@keyframes nowPulse { 0%, 100% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent); } 50% { box-shadow: 0 0 0 8px color-mix(in srgb, var(--accent) 6%, transparent); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .about.is-focusing .box:not(.is-focus) { opacity: 1; transform: none; filter: none; }
+  .about.is-scrollfx .box { transform: none; opacity: 1; }
 }
 @media (max-width: 900px) {
   .about .qa.box { padding: 18px 18px 16px; border-radius: 20px; }
@@ -1197,3 +1178,6 @@ html[data-theme="dark"] .about .qa.box { background: linear-gradient(135deg, rgb
   .about .info dd { margin: 0 0 14px; }
 }
 html[data-theme="dark"] .profile__name span { color: var(--text-2); }
+
+/* ABOUT ME · TOOLS : 같은 .tool 이름의 툴바 버튼 효과가 섞이지 않게 — 호버/클릭 시 아무 변화 없음 */
+.about .tool, .about .tool:hover, .about .tool:active { background: none; box-shadow: none; transform: none; color: inherit; transition: none; }

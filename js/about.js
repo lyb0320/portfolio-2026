@@ -1,9 +1,8 @@
 /* =========================================================
    about.js : ABOUT ME
    1) 들어오면 질문 말풍선이 '전송'되고 → 입력 중(점 3개) → 답변 박스와 줄이 빠르게 주르륵
-   2) 포커스 스크롤 : 읽는 위치의 박스만 선명하게
-   3) 타임라인 : EDUCATION · EXPERIENCE 선이 스크롤에 맞춰 그려지고 점이 톡
-   4) TOOLS : 막대가 채워지면서 숫자가 0부터 올라감
+   2) 스크롤 모션 : 아래에서 들어오는 박스가 살짝 작게 떠 있다가 제자리로 올라옴
+   3) TOOLS : 막대가 채워지면서 숫자가 0부터 올라감
    ========================================================= */
 (function () {
   var view = document.querySelector('.view--intro');
@@ -59,10 +58,10 @@
   function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
   function reset() {
     timers.forEach(clearTimeout); timers = [];
-    root.classList.remove('is-focusing');
-    root.querySelectorAll('.is-in, .is-focus, .is-hit').forEach(function (n) { n.classList.remove('is-in', 'is-focus', 'is-hit'); });
+    root.classList.remove('is-scrollfx');
+    root.querySelectorAll('.is-in').forEach(function (n) { n.classList.remove('is-in'); });
     root.querySelectorAll('.tool__val').forEach(function (el) { el.textContent = '0'; });
-    root.querySelectorAll('.tl').forEach(function (tl) { tl.style.setProperty('--tl', 0); });
+    boxes.forEach(function (b) { b.style.removeProperty('--enter'); });
   }
   function play() {
     reset();
@@ -70,7 +69,6 @@
       root.classList.remove('is-streaming');
       show([ask].concat(boxes, actions ? [actions] : []));
       groups.forEach(function (rows) { rows.forEach(show); });
-      root.classList.add('is-focusing'); onScroll();
       return;
     }
     root.classList.add('is-streaming');
@@ -93,41 +91,25 @@
     if (actions) later(function () { show([actions]); }, t);
     later(function () {
       root.classList.remove('is-streaming');
-      root.classList.add('is-focusing');
       onScroll();
+      root.classList.add('is-scrollfx');
     }, t + 200);
   }
 
-  /* 2) 포커스 + 3) 타임라인 */
-  var tls = Array.prototype.slice.call(root.querySelectorAll('.tl'));
+  /* 2) 스크롤 모션 : 박스 윗변이 화면 아래 38% 구간에 있을 때 0→1 로 '들어오는 중' */
   var ticking = false;
   function onScroll() {
-    if (ticking) return;
+    if (ticking || reduce) return;
     ticking = true;
     requestAnimationFrame(function () {
       ticking = false;
       if (!view.classList.contains('is-active')) return;
-      var vh = window.innerHeight, line = vh * 0.42;
-      var best = null, bestD = Infinity;
+      var vh = window.innerHeight;
       boxes.forEach(function (box) {
-        var r = box.getBoundingClientRect();
-        var d = (line >= r.top && line <= r.bottom) ? 0 : Math.min(Math.abs(r.top - line), Math.abs(r.bottom - line));
-        if (d < bestD) { bestD = d; best = box; }
-      });
-      // 맨 아래까지 스크롤했으면 마지막 박스
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) best = boxes[boxes.length - 1];
-      boxes.forEach(function (box) { box.classList.toggle('is-focus', box === best); });
-
-      var hitLine = vh * 0.78;
-      tls.forEach(function (tl) {
-        var r = tl.getBoundingClientRect();
-        var p = (hitLine - r.top - 22) / Math.max(1, r.height - 40);
-        tl.style.setProperty('--tl', Math.max(0, Math.min(1, p)).toFixed(3));
-        Array.prototype.forEach.call(tl.children, function (item) {
-          if (item.tagName === 'DD') return;
-          var it = item.getBoundingClientRect();
-          if (it.top < hitLine && item.classList.contains('is-in')) item.classList.add('is-hit');
-        });
+        var top = box.getBoundingClientRect().top - (parseFloat(box.style.getPropertyValue('--enter')) || 0) * 46;
+        var k = Math.max(0, Math.min(1, (top - vh * 0.62) / (vh * 0.34)));
+        k = k * k * (3 - 2 * k);              // 부드럽게
+        box.style.setProperty('--enter', k.toFixed(3));
       });
     });
   }
